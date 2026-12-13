@@ -1,0 +1,20 @@
+# Publication record for the muyu (Xiaomi Pad 7 Pro) iPadOS 27 line, published by
+# Echo76945/unixnu-for-muyu. This repository does not build a kernel: it carries the verified
+# boot artifacts, the build inputs and the handoff documentation. The buildable format 2 board
+# lives in https://github.com/Echo76945/UniXNU-muyu (same board identity, pinned revision),
+# with the second format 2 line at https://github.com/yehua123-oos/UniXNU-muyu-format2.
+
+schema_version = 2
+
+[board]
+name = "muyu"
+soc = "SM8635"
+soc_source = "sm7675"
+os_profile = "ipados-27.0.1-24A446"
+description = "Xiaomi Pad 7 Pro"
+architecture = "arm64e"
+is_gateway = false
+requires_next_chip_id = false
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu", "RamBlock", "ShengUfs", "AppleKeyStoreState", "XnuPrelink", "DarwinBoot"]

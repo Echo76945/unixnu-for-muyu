@@ -1,0 +1,32 @@
+{
+  "boot_bytes": 104767488,
+  "boot_sha256": "22a168fb50f9f2181d0a7f04d17dfe24a0d7b072a9acce99bd2cf7dfb1e7c22a",
+  "uefi_kernel_sha256": "1e8b2df8ead7ddf28b410e36728b04070bc372aa46e9a01f7036f8869dfa79ef",
+  "baseline_boot_sha256": "1e3fcbd02b5fad5fa88208a2b18817e3b0319edd9553cbe8755591d8970836c9",
+  "linked_kernel_sha256": "1af648b12d7bba41d3a2007a63ad20b64b62ffe3b0810875c209b6f586d36630",
+  "kernel_sha256": "234757c16cca391afe7d0f6e68ba3068c45d610835aac5767d009e206d1f7c96",
+  "payload_sha256": "e32f469cf8a4aafab8cdf6b095b4a37b02dbdd60b41551b1ae5b82d2567e2c25",
+  "firmware_sha256": "24aea6aef2970b641ec716522cebdc81500594cb53574b6c3587b2f061913084",
+  "menu_sha256": "e55b39317e3c167917bb80f4a21597f3f2d0ad2d430ff5d405d6060af92fb0aa",
+  "firmware_file_offset": "0x1cbb4c",
+  "added_argument": "muyu-s0-diag=1",
+  "fat_layout": "rebuilt-fat-layout",
+  "sidecars_sha256": {
+    "EFI/UniXNU/Payloads/kernel.macho.adt": "d0979aa8532062a561270743fe02087221ebf738813f313435aacb7c8f1e541c",
+    "EFI/UniXNU/Payloads/kernel.macho.trustcache": "dc655bcb2ddfaea214f9ec83659b3fc8d8b658bafac2b5a004fb4179a25c89bf",
+    "EFI/UniXNU/Payloads/kernel.macho.vroot": "e0787c6c86441714f090642594c97dee5b8bfb472278823bcde1cfa9a8a3b46b",
+    "EFI/UniXNU/Payloads/scratch-data.img": "7c5ba7883e75a8165d88d673ecaf351df1ad55a6a772689ad3d0de2045128a6a"
+  },
+  "muyu_s0_cpu_probe": {
+    "profile": "single-core-post-copy-observation",
+    "boot_stages": [
+      "xnu-text-console",
+      "first-observed-gop-cpu-copy"
+    ],
+    "present": "0xfffffff00b587310",
+    "sample": "0xfffffff00b59535c"
+  },
+  "status": "offline-pass",
+  "device_tested": false,
+  "touch_request_trace": "uncorrelated-input-and-request-stages"
+}

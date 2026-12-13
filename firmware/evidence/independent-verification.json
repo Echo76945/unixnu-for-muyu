@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "source": "independent PyFatFS readback of final Android v0 image",
+  "run_id": 49068986562,
+  "device_source": "5068a49899d901b00728ced688a55a67b8c9f49b",
+  "boot_bytes": 104767488,
+  "boot_sha256": "22a168fb50f9f2181d0a7f04d17dfe24a0d7b072a9acce99bd2cf7dfb1e7c22a",
+  "linked_kernel_sha256": "1af648b12d7bba41d3a2007a63ad20b64b62ffe3b0810875c209b6f586d36630",
+  "sealed_kernel_sha256": "234757c16cca391afe7d0f6e68ba3068c45d610835aac5767d009e206d1f7c96",
+  "payload_sha256": "e32f469cf8a4aafab8cdf6b095b4a37b02dbdd60b41551b1ae5b82d2567e2c25",
+  "uefi_sha256": "1e8b2df8ead7ddf28b410e36728b04070bc372aa46e9a01f7036f8869dfa79ef",
+  "android_v0_id_verified": true,
+  "post_hmac_recomputed": true,
+  "firmware_sha256": "24aea6aef2970b641ec716522cebdc81500594cb53574b6c3587b2f061913084",
+  "unchanged_sidecars": {
+    "kernel.macho.adt": "d0979aa8532062a561270743fe02087221ebf738813f313435aacb7c8f1e541c",
+    "kernel.macho.trustcache": "dc655bcb2ddfaea214f9ec83659b3fc8d8b658bafac2b5a004fb4179a25c89bf",
+    "kernel.macho.vroot": "e0787c6c86441714f090642594c97dee5b8bfb472278823bcde1cfa9a8a3b46b",
+    "scratch-data.img": "7c5ba7883e75a8165d88d673ecaf351df1ad55a6a772689ad3d0de2045128a6a"
+  },
+  "default_boot_argument_bytes": 906,
+  "fat_layout": "rebuilt-fat-layout",
+  "touch_request_trace": "uncorrelated-input-and-request-stages",
+  "source_hashes_verified": true,
+  "device_tested": false
+}

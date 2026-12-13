@@ -1,0 +1,9 @@
+*.img binary
+*.bundle binary
+*.jpg binary
+*.bin binary
+*.fw binary
+*.macho binary
+*.dbr binary
+*.exe binary
+*.dll binary

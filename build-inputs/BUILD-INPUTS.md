@@ -4,8 +4,9 @@
 
 ## 0. 2026-12-22 当前基线
 
-- 当前唯一冻结基线是 Release `snapshot-2026-12-22` 中的
-  `cycle-gm171-coherent-noautoreset.img`，SHA-256
+- 当前唯一冻结基线是本地工作区中的
+  `cycle-gm171-coherent-noautoreset.img`（不纳入 Git，也不上传 Release；镜像大小为
+  130,985,984 字节），SHA-256
   `748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f`。
 - 成功镜像内嵌的 `Payloads/scratch-data.img` 为 1,478,848 字节、逻辑容量 8 GiB，
   SHA-256 `88176027403c5c4f8a5f7bca8ddc81f38550e4908d656d756b2d739855375264`。
@@ -13,7 +14,7 @@
   `0e3705bc08c4bb2e7816c4686ac405cacfbacbf264f677b769cf75a7fc0c464e`；
   它不是当前设备 seed，不能用来替换成功镜像内的 seed。
 - `gm171-20261219/` 保存 GPU 基线的内核报告、AIR addon、owner trust、日志、元数据和源码归档。
-  Release 只包含不武装 watchdog 的 `cycle-gm171-coherent-noautoreset.img`。
+  完整启动镜像保留在未上传的本地工作区，本仓库只保存构建输入和证据。
 - 不要再使用 `data-reset=1`、seed-reset 镜像或本文件后面 12 月 13 日流程中的旧 seed
   去改写当前设备 Data。旧流程仅作为历史构建资料保留。
 

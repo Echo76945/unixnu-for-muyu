@@ -2,7 +2,7 @@
 
 > **仓库快照说明（2026-12-22）**：本目录保存生成该 GPU 基线的内核报告、AIR addon、
 > owner trust、设备日志、源码归档和元数据；`images/` 中的完整可启动镜像因超过 GitHub
-> 普通文件限制，只通过 Release `snapshot-2026-12-22` 发布。当前唯一冻结镜像是
+> 普通文件限制，不纳入 Git，也不上传 Release，只保留在本地工作区。当前唯一冻结镜像是
 > `cycle-gm171-coherent-noautoreset.img`，SHA-256
 > `748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f`。
 > 本文提到的 `cycle-gm171-coherent.img` 会武装自动复位 watchdog，不是当前交互基线；

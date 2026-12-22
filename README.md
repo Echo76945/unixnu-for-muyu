@@ -2,7 +2,7 @@
 
 在 **小米平板 7 Pro**（代号 `muyu`，Qualcomm SM8635 / 骁龙 8s Gen 3，Adreno 735）上运行
 **UniXNU + iPadOS 27.0.1（24A446）** 的公开进度仓库。本仓库保存 27 线交接文档、源码快照、
-可复现的构建输入和成功启动镜像，不包含私钥、口令或完整 IPSW。
+可复现的构建输入和成功启动镜像的证据，不包含私钥、口令或完整 IPSW。
 
 > **当前冻结基线（2026-12-22）**：使用
 > `cycle-gm171-coherent-noautoreset.img` 临时启动后，设备已进入系统激活/设置界面并到达桌面。
@@ -11,10 +11,10 @@
 >
 > **从现在起冻结 Data：不修改、不重建、不替换 dataseed。**
 
-当前成功镜像通过 GitHub Release 发布，不放进 Git 历史：
+当前成功镜像为 130,985,984 字节，超过 GitHub 100 MiB 普通文件限制，因此不纳入 Git，
+也不上传 Release；它保留在本地工作区，仓库只记录路径、哈希和验证证据：
 
-- Release：<https://github.com/Echo76945/unixnu-for-muyu/releases/tag/snapshot-2026-12-22>
-- 镜像：<https://github.com/Echo76945/unixnu-for-muyu/releases/download/snapshot-2026-12-22/cycle-gm171-coherent-noautoreset.img>
+- 本地路径：`D:\muyu-handoff-20261213\08-gpu\muyu-uke-gpu-gm171-20261219\images\cycle-gm171-coherent-noautoreset.img`
 - 大小：130,985,984 字节
 - SHA-256：`748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f`
 
@@ -57,7 +57,7 @@
 D:\muyu-handoff-20261213\05-tool\platform-tools\fastboot.exe -s 8c0eb373 boot D:\muyu-handoff-20261213\08-gpu\muyu-uke-gpu-gm171-20261219\images\cycle-gm171-coherent-noautoreset.img
 ```
 
-也可以先下载 Release 中的同一个镜像，再执行：
+在镜像所在目录也可以执行同一条临时启动命令：
 
 ```cmd
 fastboot.exe -s 8c0eb373 boot cycle-gm171-coherent-noautoreset.img
@@ -106,11 +106,11 @@ tools/                          Windows platform-tools 与上机文档
 SHA256SUMS / SHA256SUMS.txt     Git 文件全量 SHA-256 清单
 ```
 
-### Release 镜像
+### 当前成功镜像（未纳入仓库）
 
 | 镜像 | 大小 | SHA-256 | 说明 |
 | --- | --- | --- | --- |
-| `cycle-gm171-coherent-noautoreset.img` | 130,985,984 | `748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f` | 唯一当前冻结基线；临时 `fastboot boot` |
+| `cycle-gm171-coherent-noautoreset.img` | 130,985,984 | `748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f` | 保留在本地工作区，不进入 Git 或 Release；临时 `fastboot boot` |
 
 ### 12 月 13 日历史镜像
 
@@ -166,9 +166,10 @@ SHA256SUMS / SHA256SUMS.txt     Git 文件全量 SHA-256 清单
 ## 校验
 
 `SHA256SUMS` 和 `SHA256SUMS.txt` 覆盖仓库中所有纳入版本控制的普通文件，不包含 `.git`，
-也不包含只在 Release 分发的大镜像。Release 镜像哈希单独记录在本 README 和 Release 说明中。
+也不包含未纳入仓库的 130,985,984 字节成功镜像。该镜像哈希单独记录在本 README、交接文档和
+证据 JSON 中。
 
-下载 Release 镜像后应核对：
+每次启动本地成功镜像前应核对：
 
 ```text
 748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f

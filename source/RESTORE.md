@@ -69,7 +69,7 @@ GPU 基线所用的外部组件 pin 见
 ## 5. 注意
 
 - 不要修复、重写或强推当前设备工作区；本 bundle 只是可用于还原的快照。
-- 当前上机只允许临时 `fastboot boot` Release 中的成功镜像，不刷分区，不重建 Data。
+- 当前上机只允许临时 `fastboot boot` 本地工作区中的成功镜像，不刷分区，不重建 Data。
 - 不要把旧分支中的镜像、`data-reset=1` 安装镜像或 `seed-reset` 镜像当作当前基线。
 - `fw/`、`artifacts/`、`out/` 和外部组件仓库通常不在 Git 历史中，因此需要结合
   `build-inputs/` 与外部 pin 复现。

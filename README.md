@@ -14,7 +14,6 @@
 当前成功镜像为 130,985,984 字节，超过 GitHub 100 MiB 普通文件限制，因此不纳入 Git，
 也不上传 Release；它保留在本地工作区，仓库只记录路径、哈希和验证证据：
 
-- 本地路径：`D:\muyu-handoff-20261213\08-gpu\muyu-uke-gpu-gm171-20261219\images\cycle-gm171-coherent-noautoreset.img`
 - 大小：130,985,984 字节
 - SHA-256：`748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f`
 
@@ -50,12 +49,6 @@
 | 根卷 | `userdata`，不设置 `muyu-root-partition` |
 | 持久化参数 | `sheng-data-persist=2` |
 | 禁止参数 | `data-reset=1`、`sheng-autoreset` |
-
-设备进入 Fastboot 后，成功流程只执行：
-
-```cmd
-D:\muyu-handoff-20261213\05-tool\platform-tools\fastboot.exe -s 8c0eb373 boot D:\muyu-handoff-20261213\08-gpu\muyu-uke-gpu-gm171-20261219\images\cycle-gm171-coherent-noautoreset.img
-```
 
 在镜像所在目录也可以执行同一条临时启动命令：
 

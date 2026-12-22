@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "input_boot": "../cycles/gpu-metal-package88-adreno06c4-preflight/m6f-touch-frame-24A446.img",
+  "input_boot_sha256": "85d8a5d89ed312237f1b6e009e2ab311371d08ca8794285a0c54825eab12eb7d",
+  "uefi_fd": "../uefi-artifacts/SILICIUM_UEFI-gmu-pool-d7d2621d.fd",
+  "uefi_fd_sha256": "d7d2621d95d3f3a2e498e3be6612dfd6795b8473a7a1730c77a4f7fc53a2e921",
+  "baseline_uefi_fd_sha256": "744edfd6c8642ae8b1f652431eba84698d3fbadbc7d5d86edb6c8d0036977308",
+  "boot_shim_bytes": 112,
+  "boot_shim_sha256": "9346a527441b242c69414fd7e3d6fa17813f281d562fef13d9ba8373d39007a9",
+  "appended_dtb_tail_bytes": 980868,
+  "appended_dtb_tail_sha256": "4c56ff59e6ee18be6450b95034855d60e74d97762ed7f8da88326ae620293423",
+  "payload_bytes": 127926272,
+  "payload_sha256": "fa2090d739c8c63d785ecb6e86b47cb77b05632b0e190f1d9ddb05f044088cf4",
+  "kernel_field_bytes": 3052474,
+  "kernel_field_sha256": "01874be85f0bc62bcea637f8ac4a071fa4c995f3b07867b13a551d397b3261fc",
+  "output_boot": "../cycles/gpu-metal-package88-adreno06c4-preflight/uefi-composed.img",
+  "output_boot_sha256": "2515559e570ad30ee936a30940120bd2ca8785290a82bb665641b86ae4ba797d",
+  "output_boot_bytes": 130985984,
+  "ramdisk_offset": 3059712,
+  "status": "offline-pass",
+  "device_tested": false
+}

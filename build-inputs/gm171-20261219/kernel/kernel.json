@@ -1,0 +1,3668 @@
+{
+  "format": "MH_FILESET",
+  "inputs": {
+    "kernelcache_sha256": "38e6d9fa5f789b8228f4617ef4c6d2a3fd8ab564abdc9b62920f1db53fc1780a",
+    "native_sha256": "63e4427308153a40ff5989e78ace6a1ee3a4540769a8afa7bb6adf2346724ecb",
+    "entry": "com.apple.kernel"
+  },
+  "matcher_version": 8,
+  "matcher_signature": "6c4bb8a44ad906e85414a8551e7580fb6d7561265760b7a132b53cd3f3410473",
+  "reference_sha256": "573f264ee315b9e0fe226b1ffe6b0885bd598be40b5e006672d4cf1687658cde",
+  "closure": [
+    "com.apple.AppleFSCompression.AppleFSCompressionTypeZlib",
+    "com.apple.driver.AppleARMPlatform",
+    "com.apple.driver.AppleARMWatchdogTimer",
+    "com.apple.driver.AppleAudioClockLibs",
+    "com.apple.driver.AppleEffaceableStorage",
+    "com.apple.driver.AppleIISController",
+    "com.apple.driver.AppleM2ScalerCSCDriver",
+    "com.apple.driver.AppleMobileFileIntegrity",
+    "com.apple.driver.ApplePMGR",
+    "com.apple.driver.AppleUSBAudio",
+    "com.apple.driver.AppleUSBDeviceMux",
+    "com.apple.driver.AppleUSBHostMergeProperties",
+    "com.apple.driver.AppleUSBXDCI",
+    "com.apple.driver.IODARTFamily",
+    "com.apple.driver.usb.AppleUSBCommon",
+    "com.apple.driver.usb.AppleUSBHostCompositeDevice",
+    "com.apple.driver.usb.AppleUSBHostPlatformProperties",
+    "com.apple.driver.usb.AppleUSBHub",
+    "com.apple.driver.usb.AppleUSBXHCI",
+    "com.apple.driver.usb.IOUSBHostHIDDevice",
+    "com.apple.filesystems.apfs",
+    "com.apple.iokit.CoreAnalyticsFamily",
+    "com.apple.iokit.IOAVFamily",
+    "com.apple.iokit.IOAccessoryManager",
+    "com.apple.iokit.IOAudio2Family",
+    "com.apple.iokit.IOCECFamily",
+    "com.apple.iokit.IOCryptoAcceleratorFamily",
+    "com.apple.iokit.IOGPUFamily",
+    "com.apple.iokit.IOHDCPFamily",
+    "com.apple.iokit.IOHIDEventDriver",
+    "com.apple.iokit.IOHIDFamily",
+    "com.apple.iokit.IOMobileGraphicsFamily",
+    "com.apple.iokit.IOPCIFamily",
+    "com.apple.iokit.IOPortFamily",
+    "com.apple.iokit.IOReportFamily",
+    "com.apple.iokit.IOSCSIArchitectureModelFamily",
+    "com.apple.iokit.IOSCSIBlockCommandsDevice",
+    "com.apple.iokit.IOSerialFamily",
+    "com.apple.iokit.IOSlowAdaptiveClockingFamily",
+    "com.apple.iokit.IOStorageFamily",
+    "com.apple.iokit.IOSurface",
+    "com.apple.iokit.IOUSBDeviceFamily",
+    "com.apple.iokit.IOUSBHostFamily",
+    "com.apple.iokit.IOUSBMassStorageDriver",
+    "com.apple.kec.Libm",
+    "com.apple.kec.corecrypto",
+    "com.apple.kext.AppleMatch",
+    "com.apple.kext.CoreTrust",
+    "com.apple.kpi.bsd",
+    "com.apple.kpi.dsep",
+    "com.apple.kpi.iokit",
+    "com.apple.kpi.libkern",
+    "com.apple.kpi.mach",
+    "com.apple.kpi.private",
+    "com.apple.kpi.unsupported",
+    "com.apple.security.AppleImage4",
+    "com.apple.security.Image4",
+    "com.apple.security.sandbox"
+  ],
+  "collection_base": "0xfffffff007004000",
+  "collection_slide": "0x1f000000000",
+  "native_link_address": "0xfffffff007004000",
+  "statistics": {
+    "segment_layout": {
+      "__TEXT": {
+        "old": "0xfffffff007004000",
+        "new": "0xfffffff007184000",
+        "size": "0x1e8000"
+      },
+      "__DATA_CONST": {
+        "old": "0xfffffff0071ec000",
+        "new": "0xfffffff007de4000",
+        "size": "0x150000"
+      },
+      "__TEXT_EXEC": {
+        "old": "0xfffffff00733c000",
+        "new": "0xfffffff00ac84000",
+        "size": "0xa68000"
+      },
+      "__KLD": {
+        "old": "0xfffffff007da4000",
+        "new": "0xfffffff00b6ec000",
+        "size": "0x4000"
+      },
+      "__LASTDATA_CONST": {
+        "old": "0xfffffff007da8000",
+        "new": "0xfffffff007f34000",
+        "size": "0x4000"
+      },
+      "__LAST": {
+        "old": "0xfffffff007dac000",
+        "new": "0xfffffff00b6f0000",
+        "size": "0x0"
+      },
+      "__KLDDATA": {
+        "old": "0xfffffff007dac000",
+        "new": "0xfffffff00caf4000",
+        "size": "0x8000"
+      },
+      "__DATA": {
+        "old": "0xfffffff007db4000",
+        "new": "0xfffffff00b834000",
+        "size": "0x1b4000"
+      },
+      "__BOOTDATA": {
+        "old": "0xfffffff007f68000",
+        "new": "0xfffffff00cafc000",
+        "size": "0xd4000"
+      },
+      "__PRELINK_TEXT": {
+        "old": "0xfffffff004004000",
+        "new": "0xfffffff00b6f0000",
+        "size": "0x0"
+      },
+      "__PRELINK_INFO": {
+        "old": "0xfffffff00803c000",
+        "new": "0xfffffff00b6f0000",
+        "size": "0x0"
+      },
+      "__PLK_TEXT_EXEC": {
+        "old": "0xfffffff00803c000",
+        "new": "0xfffffff00b6f0000",
+        "size": "0x0"
+      },
+      "__PRELINK_DATA": {
+        "old": "0xfffffff00803c000",
+        "new": "0xfffffff00b9e8000",
+        "size": "0x0"
+      },
+      "__PLK_DATA_CONST": {
+        "old": "0xfffffff00803c000",
+        "new": "0xfffffff00b6f0000",
+        "size": "0x0"
+      },
+      "__PLK_LLVM_COV": {
+        "old": "0xfffffff00803c000",
+        "new": "0xfffffff00b6f0000",
+        "size": "0x0"
+      },
+      "__PLK_LINKEDIT": {
+        "old": "0xfffffff00803c000",
+        "new": "0xfffffff00b6f0000",
+        "size": "0x0"
+      },
+      "__LINKINFO": {
+        "old": "0xfffffff00803c000",
+        "new": "0xfffffff00bc58000",
+        "size": "0x48000"
+      },
+      "__LINKEDIT": {
+        "old": "0xfffffff008084000",
+        "new": "0xfffffff00bca0000",
+        "size": "0x9e8000"
+      }
+    },
+    "native_original_branches_rebound": 567,
+    "native_split_relocations": {
+      "kind_4": 53,
+      "kind_3": 17179,
+      "pointers": 108367,
+      "kind_5": 155082,
+      "kind_6": 165044,
+      "kind_7": 2312
+    },
+    "native_chain_sites": 108367,
+    "old_kernel_sites_dropped": 46666,
+    "unselected_chain_sites_dropped": 434006,
+    "kext_chain_sites_kept": 135983,
+    "kext_pointers_rebound": 84575,
+    "inline_data_pools_preserved": 6,
+    "inline_data_bytes_preserved": 7204,
+    "component_hmacs": {
+      "com.apple.kec.corecrypto": "e727652a5e1d1a8795f8de36afa043fc2211b469ef3487c86c93dc3704860aec"
+    },
+    "corecrypto_hmac_sha256": "691f703fcd146c79a4a87d702854ef228429d2a0b9c459c35a5d24647291bb8b",
+    "unselected_entries_dropped": 258,
+    "native_base": "0xfffffff007184000",
+    "native_fileoff": "0x180000"
+  },
+  "native_original_branches": [
+    {
+      "symbol": "__ZN11IOHIDDevice10conformsToEjj",
+      "source": "0xfffffff00b5ea548",
+      "target": "0xfffffff00a20ad34",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice10handleOpenEP9IOServicejPv",
+      "source": "0xfffffff00b5ea550",
+      "target": "0xfffffff00a209fbc",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice10handleStopEP9IOService",
+      "source": "0xfffffff00b5ea558",
+      "target": "0xfffffff00a1b9d08",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice11handleCloseEP9IOServicej",
+      "source": "0xfffffff00b5ea560",
+      "target": "0xfffffff00a1ba0b0",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice11handleStartEP9IOService",
+      "source": "0xfffffff00b5ea568",
+      "target": "0xfffffff00a1b9cfc",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice11setPropertyEPK8OSSymbolP8OSObject",
+      "source": "0xfffffff00b5ea570",
+      "target": "0xfffffff00a20a200",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice12didTerminateEP9IOServicejPb",
+      "source": "0xfffffff00b5ea578",
+      "target": "0xfffffff00a1b8574",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice12handleReportEP18IOMemoryDescriptor15IOHIDReportTypej",
+      "source": "0xfffffff00b5ea580",
+      "target": "0xfffffff00a1bab68",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice12updateReportEP19IOReportChannelListjPvS2_",
+      "source": "0xfffffff00b5ea588",
+      "target": "0xfffffff00a1b7be4",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice13newUserClientEP4taskPvjP12OSDictionaryPP12IOUserClient",
+      "source": "0xfffffff00b5ea590",
+      "target": "0xfffffff00a1ba2d4",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice13willTerminateEP9IOServicej",
+      "source": "0xfffffff00b5ea598",
+      "target": "0xfffffff00a1b7f48",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice14completeReportEP8OSActionij",
+      "source": "0xfffffff00b5ea5a0",
+      "target": "0xfffffff00a1bc404",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice15configureReportEP19IOReportChannelListjPvS2_",
+      "source": "0xfffffff00b5ea5a8",
+      "target": "0xfffffff00a1b7bd4",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice15createInterfaceEj",
+      "source": "0xfffffff00b5ea5b0",
+      "target": "0xfffffff00a1bc0bc",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice15registerElementEP19IOHIDElementPrivatePj",
+      "source": "0xfffffff00b5ea5b8",
+      "target": "0xfffffff00a1bb11c",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice16destroyInterfaceEj",
+      "source": "0xfffffff00b5ea5c0",
+      "target": "0xfffffff00a1bc2a0",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice17postElementValuesEPjj",
+      "source": "0xfffffff00b5ea5c8",
+      "target": "0xfffffff00a1bb4f4",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice17postElementValuesEPjjjjP15IOHIDCompletion",
+      "source": "0xfffffff00b5ea5d0",
+      "target": "0xfffffff00a1bccf8",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice17publishPropertiesEP9IOService",
+      "source": "0xfffffff00b5ea5d8",
+      "target": "0xfffffff00a1b8864",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice17stopEventDeliveryEP15IOHIDEventQueuej",
+      "source": "0xfffffff00b5ea5e0",
+      "target": "0xfffffff00a1bb28c",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice18checkEventDeliveryEP15IOHIDEventQueuejPb",
+      "source": "0xfffffff00b5ea5e8",
+      "target": "0xfffffff00a1bb3ec",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice18matchPropertyTableEP12OSDictionaryPi",
+      "source": "0xfffffff00b5ea5f0",
+      "target": "0xfffffff00a1b8614",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice18startEventDeliveryEP15IOHIDEventQueuejj",
+      "source": "0xfffffff00b5ea5f8",
+      "target": "0xfffffff00a1bb14c",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice19newDeviceUsagePairsEv",
+      "source": "0xfffffff00b5ea600",
+      "target": "0xfffffff00a1baef4",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice19updateElementValuesEPjj",
+      "source": "0xfffffff00b5ea608",
+      "target": "0xfffffff00a1bb4b0",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice19updateElementValuesEPjjjjP15IOHIDCompletionP24IOBufferMemoryDescriptor",
+      "source": "0xfffffff00b5ea610",
+      "target": "0xfffffff00a1bccec",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice20handleReportWithTimeEyP18IOMemoryDescriptor15IOHIDReportTypej",
+      "source": "0xfffffff00b5ea618",
+      "target": "0xfffffff00a1bb6a4",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice25handleReportWithTimeAsyncEyP18IOMemoryDescriptor15IOHIDReportTypejjP15IOHIDCompletion",
+      "source": "0xfffffff00b5ea620",
+      "target": "0xfffffff00a1bbf90",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice4initEP12OSDictionary",
+      "source": "0xfffffff00b5ea628",
+      "target": "0xfffffff00a1b5648",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice4stopEP9IOService",
+      "source": "0xfffffff00b5ea630",
+      "target": "0xfffffff00a1b7bf4",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice7messageEjP9IOServicePv",
+      "source": "0xfffffff00b5ea638",
+      "target": "0xfffffff00a1ba714",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice8DispatchE5IORPC",
+      "source": "0xfffffff00b5ea640",
+      "target": "0xfffffff00a1ff80c",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice9getReportEP18IOMemoryDescriptor15IOHIDReportTypej",
+      "source": "0xfffffff00b5ea648",
+      "target": "0xfffffff00a1bac24",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice9getReportEP18IOMemoryDescriptor15IOHIDReportTypejjP15IOHIDCompletion",
+      "source": "0xfffffff00b5ea650",
+      "target": "0xfffffff00a1bb644",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice9setReportEP18IOMemoryDescriptor15IOHIDReportTypej",
+      "source": "0xfffffff00b5ea658",
+      "target": "0xfffffff00a1bada8",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDevice9setReportEP18IOMemoryDescriptor15IOHIDReportTypejjP15IOHIDCompletion",
+      "source": "0xfffffff00b5ea660",
+      "target": "0xfffffff00a1bb668",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDeviceC2EPK11OSMetaClass",
+      "source": "0xfffffff00b5ea668",
+      "target": "0xfffffff00a1b5574",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN11IOHIDDeviceD2Ev",
+      "source": "0xfffffff00b5ea670",
+      "target": "0xfffffff00a1b55ac",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI12opaque201_11Ev",
+      "source": "0xfffffff00b617e14",
+      "target": "0xfffffff00a69f9fc",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI13opaque256_408Ev",
+      "source": "0xfffffff00b617e1c",
+      "target": "0xfffffff00a68f464",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI13setPowerStateEmP9IOService",
+      "source": "0xfffffff00b617e24",
+      "target": "0xfffffff00a68f1cc",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI13setPropertiesEP8OSObject",
+      "source": "0xfffffff00b617e2c",
+      "target": "0xfffffff00a683fcc",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque181_7772Ev",
+      "source": "0xfffffff00b617e34",
+      "target": "0xfffffff00a69e320",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque182_3436Ev",
+      "source": "0xfffffff00b617e3c",
+      "target": "0xfffffff00a69e51c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque188_8911Ev",
+      "source": "0xfffffff00b617e44",
+      "target": "0xfffffff00a6940a4",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque192_7721Ev",
+      "source": "0xfffffff00b617e4c",
+      "target": "0xfffffff00a69f238",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque199_3291Ev",
+      "source": "0xfffffff00b617e54",
+      "target": "0xfffffff00a6a6330",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque202_5609Ev",
+      "source": "0xfffffff00b617e5c",
+      "target": "0xfffffff00a6773cc",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque228_5718Ev",
+      "source": "0xfffffff00b617e64",
+      "target": "0xfffffff00a6763b4",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque260_7958Ev",
+      "source": "0xfffffff00b617e6c",
+      "target": "0xfffffff00a68f410",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI14opaque266_2669Ev",
+      "source": "0xfffffff00b617e74",
+      "target": "0xfffffff00a68f4d8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque168_80514Ev",
+      "source": "0xfffffff00b617e7c",
+      "target": "0xfffffff00a675a64",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque169_12247Ev",
+      "source": "0xfffffff00b617e84",
+      "target": "0xfffffff00a675bfc",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque170_59161Ev",
+      "source": "0xfffffff00b617e8c",
+      "target": "0xfffffff00a675e34",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque171_41939Ev",
+      "source": "0xfffffff00b617e94",
+      "target": "0xfffffff00a675ffc",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque173_66378Ev",
+      "source": "0xfffffff00b617e9c",
+      "target": "0xfffffff00a675d68",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque174_28409Ev",
+      "source": "0xfffffff00b617ea4",
+      "target": "0xfffffff00a675fa0",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque177_61756Ev",
+      "source": "0xfffffff00b617eac",
+      "target": "0xfffffff00a697594",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque178_41119Ev",
+      "source": "0xfffffff00b617eb4",
+      "target": "0xfffffff00a69ddcc",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque180_21911Ev",
+      "source": "0xfffffff00b617ebc",
+      "target": "0xfffffff00a69df00",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque183_48692Ev",
+      "source": "0xfffffff00b617ec4",
+      "target": "0xfffffff00a69e720",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque185_66400Ev",
+      "source": "0xfffffff00b617ecc",
+      "target": "0xfffffff00a69e784",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque189_65152Ev",
+      "source": "0xfffffff00b617ed4",
+      "target": "0xfffffff00a6959e4",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque190_16725Ev",
+      "source": "0xfffffff00b617edc",
+      "target": "0xfffffff00a67cc34",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque191_63362Ev",
+      "source": "0xfffffff00b617ee4",
+      "target": "0xfffffff00a67ce6c",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque193_95960Ev",
+      "source": "0xfffffff00b617eec",
+      "target": "0xfffffff00a69f734",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque195_33516Ev",
+      "source": "0xfffffff00b617ef4",
+      "target": "0xfffffff00a6a4bcc",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque196_60629Ev",
+      "source": "0xfffffff00b617efc",
+      "target": "0xfffffff00a69d8a8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque197_11209Ev",
+      "source": "0xfffffff00b617f04",
+      "target": "0xfffffff00a6a11ec",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque200_62531Ev",
+      "source": "0xfffffff00b617f0c",
+      "target": "0xfffffff00a6a6338",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque203_37109Ev",
+      "source": "0xfffffff00b617f14",
+      "target": "0xfffffff00a6a99e8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque204_46767Ev",
+      "source": "0xfffffff00b617f1c",
+      "target": "0xfffffff00a6a53c4",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque205_42862Ev",
+      "source": "0xfffffff00b617f24",
+      "target": "0xfffffff00a6a59b0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque206_45454Ev",
+      "source": "0xfffffff00b617f2c",
+      "target": "0xfffffff00a67fd54",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque209_89734Ev",
+      "source": "0xfffffff00b617f34",
+      "target": "0xfffffff00a6a59f0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque210_74184Ev",
+      "source": "0xfffffff00b617f3c",
+      "target": "0xfffffff00a6a5a08",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque211_87658Ev",
+      "source": "0xfffffff00b617f44",
+      "target": "0xfffffff00a6776bc",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque214_30558Ev",
+      "source": "0xfffffff00b617f4c",
+      "target": "0xfffffff00a679c68",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque215_34770Ev",
+      "source": "0xfffffff00b617f54",
+      "target": "0xfffffff00a679ca4",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque217_24828Ev",
+      "source": "0xfffffff00b617f5c",
+      "target": "0xfffffff00a6775a4",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque218_70899Ev",
+      "source": "0xfffffff00b617f64",
+      "target": "0xfffffff00a6a5bf0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque219_34733Ev",
+      "source": "0xfffffff00b617f6c",
+      "target": "0xfffffff00a67d084",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque221_82633Ev",
+      "source": "0xfffffff00b617f74",
+      "target": "0xfffffff00a67d5fc",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque222_12012Ev",
+      "source": "0xfffffff00b617f7c",
+      "target": "0xfffffff00a67d3ec",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque223_42682Ev",
+      "source": "0xfffffff00b617f84",
+      "target": "0xfffffff00a67d98c",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque229_24137Ev",
+      "source": "0xfffffff00b617f8c",
+      "target": "0xfffffff00a679d44",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque230_25687Ev",
+      "source": "0xfffffff00b617f94",
+      "target": "0xfffffff00a6712d4",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque232_36440Ev",
+      "source": "0xfffffff00b617f9c",
+      "target": "0xfffffff00a675060",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque234_34984Ev",
+      "source": "0xfffffff00b617fa4",
+      "target": "0xfffffff00a67a2bc",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque235_13622Ev",
+      "source": "0xfffffff00b617fac",
+      "target": "0xfffffff00a690014",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque236_64291Ev",
+      "source": "0xfffffff00b617fb4",
+      "target": "0xfffffff00a67a68c",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque237_16243Ev",
+      "source": "0xfffffff00b617fbc",
+      "target": "0xfffffff00a67a6c4",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque238_36201Ev",
+      "source": "0xfffffff00b617fc4",
+      "target": "0xfffffff00a67a6d4",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque240_32648Ev",
+      "source": "0xfffffff00b617fcc",
+      "target": "0xfffffff00a6a5cc8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque241_69298Ev",
+      "source": "0xfffffff00b617fd4",
+      "target": "0xfffffff00a6a5be0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque242_22580Ev",
+      "source": "0xfffffff00b617fdc",
+      "target": "0xfffffff00a6a08e0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque243_98223Ev",
+      "source": "0xfffffff00b617fe4",
+      "target": "0xfffffff00a6a0924",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque244_55128Ev",
+      "source": "0xfffffff00b617fec",
+      "target": "0xfffffff00a6a0998",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque245_69411Ev",
+      "source": "0xfffffff00b617ff4",
+      "target": "0xfffffff00a6a09d8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque247_42811Ev",
+      "source": "0xfffffff00b617ffc",
+      "target": "0xfffffff00a69bd74",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque248_63742Ev",
+      "source": "0xfffffff00b618004",
+      "target": "0xfffffff00a69cf5c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque249_41213Ev",
+      "source": "0xfffffff00b61800c",
+      "target": "0xfffffff00a695a04",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque250_74631Ev",
+      "source": "0xfffffff00b618014",
+      "target": "0xfffffff00a6a2ce0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque251_82165Ev",
+      "source": "0xfffffff00b61801c",
+      "target": "0xfffffff00a6a35bc",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque253_24899Ev",
+      "source": "0xfffffff00b618024",
+      "target": "0xfffffff00a68f9e8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque255_47426Ev",
+      "source": "0xfffffff00b61802c",
+      "target": "0xfffffff00a68f400",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque257_47919Ev",
+      "source": "0xfffffff00b618034",
+      "target": "0xfffffff00a68f438",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque258_12668Ejjjj",
+      "source": "0xfffffff00b61803c",
+      "target": "0xfffffff00a68f490",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque259_22350Ev",
+      "source": "0xfffffff00b618044",
+      "target": "0xfffffff00a68f42c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque261_51111Ev",
+      "source": "0xfffffff00b61804c",
+      "target": "0xfffffff00a68f47c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque262_15999Ev",
+      "source": "0xfffffff00b618054",
+      "target": "0xfffffff00a68f450",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque263_31724Ev",
+      "source": "0xfffffff00b61805c",
+      "target": "0xfffffff00a68f4b0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque265_73469Ev",
+      "source": "0xfffffff00b618064",
+      "target": "0xfffffff00a68f4c8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque271_24159Ev",
+      "source": "0xfffffff00b61806c",
+      "target": "0xfffffff00a69a53c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque272_95478Ev",
+      "source": "0xfffffff00b618074",
+      "target": "0xfffffff00a69a57c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque273_28581Ev",
+      "source": "0xfffffff00b61807c",
+      "target": "0xfffffff00a69aa38",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque276_64527Ev",
+      "source": "0xfffffff00b618084",
+      "target": "0xfffffff00a6a6340",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI15opaque279_86946Ev",
+      "source": "0xfffffff00b61808c",
+      "target": "0xfffffff00a69bbc8",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque172_172822Ev",
+      "source": "0xfffffff00b618094",
+      "target": "0xfffffff00a675bb0",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque175_179075Ev",
+      "source": "0xfffffff00b61809c",
+      "target": "0xfffffff00a69fe80",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque176_158017Ev",
+      "source": "0xfffffff00b6180a4",
+      "target": "0xfffffff00a69fed0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque184_353640Ev",
+      "source": "0xfffffff00b6180ac",
+      "target": "0xfffffff00a69e72c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque186_252017Ev",
+      "source": "0xfffffff00b6180b4",
+      "target": "0xfffffff00a69efe0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque187_134321Ev",
+      "source": "0xfffffff00b6180bc",
+      "target": "0xfffffff00a6932b0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque194_198711Ev",
+      "source": "0xfffffff00b6180c4",
+      "target": "0xfffffff00a69f76c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque198_195820Ev",
+      "source": "0xfffffff00b6180cc",
+      "target": "0xfffffff00a6a5194",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque207_100187Ev",
+      "source": "0xfffffff00b6180d4",
+      "target": "0xfffffff00a67ef48",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque208_122303Ev",
+      "source": "0xfffffff00b6180dc",
+      "target": "0xfffffff00a67edd4",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque212_134975Ev",
+      "source": "0xfffffff00b6180e4",
+      "target": "0xfffffff00a6776c8",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque213_117855Ev",
+      "source": "0xfffffff00b6180ec",
+      "target": "0xfffffff00a679c1c",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque216_208310Ev",
+      "source": "0xfffffff00b6180f4",
+      "target": "0xfffffff00a6a5a14",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque220_101929Ev",
+      "source": "0xfffffff00b6180fc",
+      "target": "0xfffffff00a67d120",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque224_147450Ev",
+      "source": "0xfffffff00b618104",
+      "target": "0xfffffff00a67e1d8",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque225_111328Ev",
+      "source": "0xfffffff00b61810c",
+      "target": "0xfffffff00a6756b8",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque226_239472Ev",
+      "source": "0xfffffff00b618114",
+      "target": "0xfffffff00a68493c",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque231_120202Ev",
+      "source": "0xfffffff00b61811c",
+      "target": "0xfffffff00a674d70",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque233_167871Ev",
+      "source": "0xfffffff00b618124",
+      "target": "0xfffffff00a679d58",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque239_105965Ev",
+      "source": "0xfffffff00b61812c",
+      "target": "0xfffffff00a686ae8",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque246_215256Ev",
+      "source": "0xfffffff00b618134",
+      "target": "0xfffffff00a6a0a18",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque252_188902Ev",
+      "source": "0xfffffff00b61813c",
+      "target": "0xfffffff00a68f4f0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque254_208848Ev",
+      "source": "0xfffffff00b618144",
+      "target": "0xfffffff00a68f41c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque264_149256Ev",
+      "source": "0xfffffff00b61814c",
+      "target": "0xfffffff00a68f4bc",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI16opaque274_119971Ev",
+      "source": "0xfffffff00b618154",
+      "target": "0xfffffff00a69b604",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI20callPlatformFunctionEPK8OSSymbolbPvS3_S3_S3_",
+      "source": "0xfffffff00b61815c",
+      "target": "0xfffffff00a675950",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI21powerStateDidChangeToEmmP9IOService",
+      "source": "0xfffffff00b618164",
+      "target": "0xfffffff00a6753b8",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI22powerStateWillChangeToEmmP9IOService",
+      "source": "0xfffffff00b61816c",
+      "target": "0xfffffff00a6754f8",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI27maxCapabilityForDomainStateEm",
+      "source": "0xfffffff00b618174",
+      "target": "0xfffffff00a675504",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI31initialPowerStateForDomainStateEm",
+      "source": "0xfffffff00b61817c",
+      "target": "0xfffffff00a676118",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI4freeEv",
+      "source": "0xfffffff00b618184",
+      "target": "0xfffffff00a68f008",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI4initEP12OSDictionary",
+      "source": "0xfffffff00b61818c",
+      "target": "0xfffffff00a68d930",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI4stopEP9IOService",
+      "source": "0xfffffff00b618194",
+      "target": "0xfffffff00a68eee0",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCI9terminateEj",
+      "source": "0xfffffff00b61819c",
+      "target": "0xfffffff00a675218",
+      "owner": "com.apple.iokit.IOUSBDeviceFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCIC2EPK11OSMetaClass",
+      "source": "0xfffffff00b6181a4",
+      "target": "0xfffffff00a68d85c",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXDCID2Ev",
+      "source": "0xfffffff00b6181ac",
+      "target": "0xfffffff00a68d894",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI10handleOpenEP9IOServicejPv",
+      "source": "0xfffffff00b6181b4",
+      "target": "0xfffffff00a70df50",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI11handleCloseEP9IOServicej",
+      "source": "0xfffffff00b6181bc",
+      "target": "0xfffffff00a70e344",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI11ioInterruptEP22IOInterruptEventSourcei",
+      "source": "0xfffffff00b6181c4",
+      "target": "0xfffffff00a8ecabc",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI12didTerminateEP9IOServicejPb",
+      "source": "0xfffffff00b6181cc",
+      "target": "0xfffffff00a70d6b0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI12opaque211_40Ev",
+      "source": "0xfffffff00b6181d4",
+      "target": "0xfffffff00a7173ac",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI12ringDoorbellEjj",
+      "source": "0xfffffff00b6181dc",
+      "target": "0xfffffff00a8eee14",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI13opaque242_422Ev",
+      "source": "0xfffffff00b6181e4",
+      "target": "0xfffffff00a71178c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI13opaque293_508Ev",
+      "source": "0xfffffff00b6181ec",
+      "target": "0xfffffff00a8eed68",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI13setPowerStateEmP9IOService",
+      "source": "0xfffffff00b6181f4",
+      "target": "0xfffffff00a70fe34",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI13setPropertiesEP8OSObject",
+      "source": "0xfffffff00b6181fc",
+      "target": "0xfffffff00a70e418",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque169_8913Ev",
+      "source": "0xfffffff00b618204",
+      "target": "0xfffffff00a70de88",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque180_6714Ev",
+      "source": "0xfffffff00b61820c",
+      "target": "0xfffffff00a8f11a4",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque184_9879Ev",
+      "source": "0xfffffff00b618214",
+      "target": "0xfffffff00a7123c0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque198_3102Ev",
+      "source": "0xfffffff00b61821c",
+      "target": "0xfffffff00a70fcd0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque208_3686Ev",
+      "source": "0xfffffff00b618224",
+      "target": "0xfffffff00a716608",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque216_1789Ev",
+      "source": "0xfffffff00b61822c",
+      "target": "0xfffffff00a718750",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque217_3167Ev",
+      "source": "0xfffffff00b618234",
+      "target": "0xfffffff00a7187a4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque239_4821Ev",
+      "source": "0xfffffff00b61823c",
+      "target": "0xfffffff00a71ca24",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque265_5932Ev",
+      "source": "0xfffffff00b618244",
+      "target": "0xfffffff00a718c98",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque272_4896Ev",
+      "source": "0xfffffff00b61824c",
+      "target": "0xfffffff00a719c80",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque283_8160Ev",
+      "source": "0xfffffff00b618254",
+      "target": "0xfffffff00a8e79d4",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque304_9628Ev",
+      "source": "0xfffffff00b61825c",
+      "target": "0xfffffff00a8f5678",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI14opaque320_1463Ev",
+      "source": "0xfffffff00b618264",
+      "target": "0xfffffff00a8f8b08",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque168_23073Ev",
+      "source": "0xfffffff00b61826c",
+      "target": "0xfffffff00a711608",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque170_74405Ev",
+      "source": "0xfffffff00b618274",
+      "target": "0xfffffff00a70e28c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque171_36960Ev",
+      "source": "0xfffffff00b61827c",
+      "target": "0xfffffff00a70ea6c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque172_96712Ev",
+      "source": "0xfffffff00b618284",
+      "target": "0xfffffff00a70ed60",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque174_16327Ev",
+      "source": "0xfffffff00b61828c",
+      "target": "0xfffffff00a70daa8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque175_26741Ev",
+      "source": "0xfffffff00b618294",
+      "target": "0xfffffff00a70b764",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque178_35697Ev",
+      "source": "0xfffffff00b61829c",
+      "target": "0xfffffff00a712248",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque181_21850Ev",
+      "source": "0xfffffff00b6182a4",
+      "target": "0xfffffff00a710ec4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque182_21354Ev",
+      "source": "0xfffffff00b6182ac",
+      "target": "0xfffffff00a8f122c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque183_47509Ev",
+      "source": "0xfffffff00b6182b4",
+      "target": "0xfffffff00a8f211c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque185_53103Ev",
+      "source": "0xfffffff00b6182bc",
+      "target": "0xfffffff00a710a1c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque186_56308Ev",
+      "source": "0xfffffff00b6182c4",
+      "target": "0xfffffff00a71321c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque187_82820Ev",
+      "source": "0xfffffff00b6182cc",
+      "target": "0xfffffff00a713384",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque189_41268Ev",
+      "source": "0xfffffff00b6182d4",
+      "target": "0xfffffff00a713ab8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque190_16539Ev",
+      "source": "0xfffffff00b6182dc",
+      "target": "0xfffffff00a713ac4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque191_90259Ev",
+      "source": "0xfffffff00b6182e4",
+      "target": "0xfffffff00a70f7b8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque192_88517Ev",
+      "source": "0xfffffff00b6182ec",
+      "target": "0xfffffff00a70f7f0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque193_27448Ev",
+      "source": "0xfffffff00b6182f4",
+      "target": "0xfffffff00a8e5638",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque194_38801Ev",
+      "source": "0xfffffff00b6182fc",
+      "target": "0xfffffff00a8e72a8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque195_66967Ev",
+      "source": "0xfffffff00b618304",
+      "target": "0xfffffff00a70f9a4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque196_48037Ev",
+      "source": "0xfffffff00b61830c",
+      "target": "0xfffffff00a70f9b0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque200_24545Ev",
+      "source": "0xfffffff00b618314",
+      "target": "0xfffffff00a8e8d60",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque201_26739Ev",
+      "source": "0xfffffff00b61831c",
+      "target": "0xfffffff00a70fe28",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque202_90512Ev",
+      "source": "0xfffffff00b618324",
+      "target": "0xfffffff00a714458",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque203_12345Ev",
+      "source": "0xfffffff00b61832c",
+      "target": "0xfffffff00a714e74",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque204_24782Ev",
+      "source": "0xfffffff00b618334",
+      "target": "0xfffffff00a7153b4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque205_76776Ev",
+      "source": "0xfffffff00b61833c",
+      "target": "0xfffffff00a7158a0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque206_59365Ev",
+      "source": "0xfffffff00b618344",
+      "target": "0xfffffff00a715d40",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque207_30273Ev",
+      "source": "0xfffffff00b61834c",
+      "target": "0xfffffff00a7161a4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque209_35465Ev",
+      "source": "0xfffffff00b618354",
+      "target": "0xfffffff00a716aa8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque210_94157Ev",
+      "source": "0xfffffff00b61835c",
+      "target": "0xfffffff00a716f48",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque212_30285Ev",
+      "source": "0xfffffff00b618364",
+      "target": "0xfffffff00a717810",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque213_86096Ev",
+      "source": "0xfffffff00b61836c",
+      "target": "0xfffffff00a717cdc",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque214_51549Ev",
+      "source": "0xfffffff00b618374",
+      "target": "0xfffffff00a7181f0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque215_47400Ev",
+      "source": "0xfffffff00b61837c",
+      "target": "0xfffffff00a7186e4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque218_27848Ev",
+      "source": "0xfffffff00b618384",
+      "target": "0xfffffff00a8e9208",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque219_90742Ev",
+      "source": "0xfffffff00b61838c",
+      "target": "0xfffffff00a8e9350",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque220_15712Ev",
+      "source": "0xfffffff00b618394",
+      "target": "0xfffffff00a8ea180",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque221_24828Ev",
+      "source": "0xfffffff00b61839c",
+      "target": "0xfffffff00a8ea41c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque223_36361Ev",
+      "source": "0xfffffff00b6183a4",
+      "target": "0xfffffff00a8ea6fc",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque224_21868Ev",
+      "source": "0xfffffff00b6183ac",
+      "target": "0xfffffff00a8ea9d8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque226_50053Ev",
+      "source": "0xfffffff00b6183b4",
+      "target": "0xfffffff00a8eaca0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque227_65653Ev",
+      "source": "0xfffffff00b6183bc",
+      "target": "0xfffffff00a8eb85c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque230_60797Ev",
+      "source": "0xfffffff00b6183c4",
+      "target": "0xfffffff00a8ebcc0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque231_10567Ev",
+      "source": "0xfffffff00b6183cc",
+      "target": "0xfffffff00a8e54d0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque232_69337Ev",
+      "source": "0xfffffff00b6183d4",
+      "target": "0xfffffff00a8e4fb0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque233_32992Ev",
+      "source": "0xfffffff00b6183dc",
+      "target": "0xfffffff00a8e50ac",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque234_18681Ev",
+      "source": "0xfffffff00b6183e4",
+      "target": "0xfffffff00a8e50e4",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque235_63248Ev",
+      "source": "0xfffffff00b6183ec",
+      "target": "0xfffffff00a71c3d0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque236_38152Ev",
+      "source": "0xfffffff00b6183f4",
+      "target": "0xfffffff00a71c61c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque237_69352Ev",
+      "source": "0xfffffff00b6183fc",
+      "target": "0xfffffff00a71c948",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque240_17393Ev",
+      "source": "0xfffffff00b618404",
+      "target": "0xfffffff00a718844",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque241_37259Ev",
+      "source": "0xfffffff00b61840c",
+      "target": "0xfffffff00a711614",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque243_46007Ev",
+      "source": "0xfffffff00b618414",
+      "target": "0xfffffff00a8e7a58",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque244_35836Ev",
+      "source": "0xfffffff00b61841c",
+      "target": "0xfffffff00a71a460",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque247_63192Ev",
+      "source": "0xfffffff00b618424",
+      "target": "0xfffffff00a71ccb8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque248_83903Ev",
+      "source": "0xfffffff00b61842c",
+      "target": "0xfffffff00a71ce48",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque249_81074Ev",
+      "source": "0xfffffff00b618434",
+      "target": "0xfffffff00a8f8924",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque251_10948Ev",
+      "source": "0xfffffff00b61843c",
+      "target": "0xfffffff00a71a5b8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque252_20517Ev",
+      "source": "0xfffffff00b618444",
+      "target": "0xfffffff00a71a934",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque253_20283Ev",
+      "source": "0xfffffff00b61844c",
+      "target": "0xfffffff00a8f7268",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque254_29509Ev",
+      "source": "0xfffffff00b618454",
+      "target": "0xfffffff00a8f7870",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque255_20368Ev",
+      "source": "0xfffffff00b61845c",
+      "target": "0xfffffff00a71abd0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque256_20316Ev",
+      "source": "0xfffffff00b618464",
+      "target": "0xfffffff00a8ef2ac",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque257_22524Ev",
+      "source": "0xfffffff00b61846c",
+      "target": "0xfffffff00a8ebe50",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque258_57260Ev",
+      "source": "0xfffffff00b618474",
+      "target": "0xfffffff00a8ebf50",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque261_78014Ev",
+      "source": "0xfffffff00b61847c",
+      "target": "0xfffffff00a71ba64",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque262_74948Ev",
+      "source": "0xfffffff00b618484",
+      "target": "0xfffffff00a8f6338",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque263_67249Ev",
+      "source": "0xfffffff00b61848c",
+      "target": "0xfffffff00a7188b0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque266_96186Ev",
+      "source": "0xfffffff00b618494",
+      "target": "0xfffffff00a718e9c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque267_22379Ev",
+      "source": "0xfffffff00b61849c",
+      "target": "0xfffffff00a718f04",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque268_27567Ev",
+      "source": "0xfffffff00b6184a4",
+      "target": "0xfffffff00a718f68",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque270_50718Ev",
+      "source": "0xfffffff00b6184ac",
+      "target": "0xfffffff00a719a18",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque271_47541Ev",
+      "source": "0xfffffff00b6184b4",
+      "target": "0xfffffff00a719a90",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque273_41372Ev",
+      "source": "0xfffffff00b6184bc",
+      "target": "0xfffffff00a71a06c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque274_49104Ev",
+      "source": "0xfffffff00b6184c4",
+      "target": "0xfffffff00a71afb8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque275_32581Ev",
+      "source": "0xfffffff00b6184cc",
+      "target": "0xfffffff00a71b164",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque276_47141Ev",
+      "source": "0xfffffff00b6184d4",
+      "target": "0xfffffff00a71b468",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque277_64323Ev",
+      "source": "0xfffffff00b6184dc",
+      "target": "0xfffffff00a8e52e8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque278_29215Ev",
+      "source": "0xfffffff00b6184e4",
+      "target": "0xfffffff00a8e5330",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque279_14658Ev",
+      "source": "0xfffffff00b6184ec",
+      "target": "0xfffffff00a8e533c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque280_84442Ev",
+      "source": "0xfffffff00b6184f4",
+      "target": "0xfffffff00a71b508",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque282_45867Ev",
+      "source": "0xfffffff00b6184fc",
+      "target": "0xfffffff00a8f70f8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque284_92653Ev",
+      "source": "0xfffffff00b618504",
+      "target": "0xfffffff00a8e7a14",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque285_40396Ev",
+      "source": "0xfffffff00b61850c",
+      "target": "0xfffffff00a8e7bd0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque288_41375Ev",
+      "source": "0xfffffff00b618514",
+      "target": "0xfffffff00a8eca3c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque290_15984Ev",
+      "source": "0xfffffff00b61851c",
+      "target": "0xfffffff00a8ed338",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque291_76670Ev",
+      "source": "0xfffffff00b618524",
+      "target": "0xfffffff00a8ed374",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque292_27704Ev",
+      "source": "0xfffffff00b61852c",
+      "target": "0xfffffff00a8ee7d8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque296_44206Ev",
+      "source": "0xfffffff00b618534",
+      "target": "0xfffffff00a8f3ad4",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque297_51951Ev",
+      "source": "0xfffffff00b61853c",
+      "target": "0xfffffff00a8f4410",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque299_31050Ev",
+      "source": "0xfffffff00b618544",
+      "target": "0xfffffff00a8e4c88",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque300_61116Ev",
+      "source": "0xfffffff00b61854c",
+      "target": "0xfffffff00a8e4da0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque301_30626Ev",
+      "source": "0xfffffff00b618554",
+      "target": "0xfffffff00a8e4e30",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque302_89798Ev",
+      "source": "0xfffffff00b61855c",
+      "target": "0xfffffff00a8e4ef0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque303_24878Ev",
+      "source": "0xfffffff00b618564",
+      "target": "0xfffffff00a8f55e0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque305_72407Ev",
+      "source": "0xfffffff00b61856c",
+      "target": "0xfffffff00a8f5858",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque306_56003Ev",
+      "source": "0xfffffff00b618574",
+      "target": "0xfffffff00a8f586c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque307_32676Ev",
+      "source": "0xfffffff00b61857c",
+      "target": "0xfffffff00a8f587c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque308_30447Ev",
+      "source": "0xfffffff00b618584",
+      "target": "0xfffffff00a8f5890",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque309_18419Ev",
+      "source": "0xfffffff00b61858c",
+      "target": "0xfffffff00a8f8308",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque311_73461Ev",
+      "source": "0xfffffff00b618594",
+      "target": "0xfffffff00a8f8908",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque312_85243Ev",
+      "source": "0xfffffff00b61859c",
+      "target": "0xfffffff00a8f8914",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque313_81771Ev",
+      "source": "0xfffffff00b6185a4",
+      "target": "0xfffffff00a8f8930",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque314_15313Ev",
+      "source": "0xfffffff00b6185ac",
+      "target": "0xfffffff00a8f8970",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque318_38334Ev",
+      "source": "0xfffffff00b6185b4",
+      "target": "0xfffffff00a8f89a8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque321_33142Ev",
+      "source": "0xfffffff00b6185bc",
+      "target": "0xfffffff00a8f8bb8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15opaque322_12600Ev",
+      "source": "0xfffffff00b6185c4",
+      "target": "0xfffffff00a8f7f78",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI15registerServiceEj",
+      "source": "0xfffffff00b6185cc",
+      "target": "0xfffffff00a70c23c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque173_109771Ev",
+      "source": "0xfffffff00b6185d4",
+      "target": "0xfffffff00a70d8ec",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque176_208090Ev",
+      "source": "0xfffffff00b6185dc",
+      "target": "0xfffffff00a70bbb0",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque177_106614Ev",
+      "source": "0xfffffff00b6185e4",
+      "target": "0xfffffff00a8e4800",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque179_109683Ev",
+      "source": "0xfffffff00b6185ec",
+      "target": "0xfffffff00a71ce38",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque197_122473Ev",
+      "source": "0xfffffff00b6185f4",
+      "target": "0xfffffff00a70fb40",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque199_119487Ev",
+      "source": "0xfffffff00b6185fc",
+      "target": "0xfffffff00a8e8850",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque222_136765Ev",
+      "source": "0xfffffff00b618604",
+      "target": "0xfffffff00a8ea5bc",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque225_159327Ev",
+      "source": "0xfffffff00b61860c",
+      "target": "0xfffffff00a8eab54",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque228_230926Ev",
+      "source": "0xfffffff00b618614",
+      "target": "0xfffffff00a8eb984",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque229_116568Ev",
+      "source": "0xfffffff00b61861c",
+      "target": "0xfffffff00a8ebb08",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque238_168854Ev",
+      "source": "0xfffffff00b618624",
+      "target": "0xfffffff00a71ca08",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque245_264778Ev",
+      "source": "0xfffffff00b61862c",
+      "target": "0xfffffff00a71a794",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque246_139010Ev",
+      "source": "0xfffffff00b618634",
+      "target": "0xfffffff00a71cb24",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque250_204682Ev",
+      "source": "0xfffffff00b61863c",
+      "target": "0xfffffff00a8f5898",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque259_160917Ev",
+      "source": "0xfffffff00b618644",
+      "target": "0xfffffff00a8f5cc8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque260_153117Ev",
+      "source": "0xfffffff00b61864c",
+      "target": "0xfffffff00a8f6054",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque264_119545Ev",
+      "source": "0xfffffff00b618654",
+      "target": "0xfffffff00a718ab8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque269_250422Ev",
+      "source": "0xfffffff00b61865c",
+      "target": "0xfffffff00a719494",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque281_145127Ev",
+      "source": "0xfffffff00b618664",
+      "target": "0xfffffff00a8f63dc",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque295_131051Ev",
+      "source": "0xfffffff00b61866c",
+      "target": "0xfffffff00a8f0918",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque298_183281Ev",
+      "source": "0xfffffff00b618674",
+      "target": "0xfffffff00a8f4c8c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque310_103885Ev",
+      "source": "0xfffffff00b61867c",
+      "target": "0xfffffff00a8f85e0",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque316_172761Ev",
+      "source": "0xfffffff00b618684",
+      "target": "0xfffffff00a8f8988",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI16opaque319_253396Ev",
+      "source": "0xfffffff00b61868c",
+      "target": "0xfffffff00a8f8a58",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI18matchPropertyTableEP12OSDictionaryPi",
+      "source": "0xfffffff00b618694",
+      "target": "0xfffffff00a70f378",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI18systemWillShutdownEj",
+      "source": "0xfffffff00b61869c",
+      "target": "0xfffffff00a7117dc",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI20isochronousInterruptEP22IOInterruptEventSourcei",
+      "source": "0xfffffff00b6186a4",
+      "target": "0xfffffff00a8ec534",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI21powerStateDidChangeToEmmP9IOService",
+      "source": "0xfffffff00b6186ac",
+      "target": "0xfffffff00a710b50",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI22powerStateWillChangeToEmmP9IOService",
+      "source": "0xfffffff00b6186b4",
+      "target": "0xfffffff00a710aa8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI26isochronousFilterInterruptEP28IOFilterInterruptEventSource",
+      "source": "0xfffffff00b6186bc",
+      "target": "0xfffffff00a8ec1cc",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI27maxCapabilityForDomainStateEm",
+      "source": "0xfffffff00b6186c4",
+      "target": "0xfffffff00a71120c",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI31initialPowerStateForDomainStateEm",
+      "source": "0xfffffff00b6186cc",
+      "target": "0xfffffff00a7115c8",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI4freeEv",
+      "source": "0xfffffff00b6186d4",
+      "target": "0xfffffff00a8e4a70",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI4initEP12OSDictionary",
+      "source": "0xfffffff00b6186dc",
+      "target": "0xfffffff00a8e13a8",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI4openEP9IOServicejPv",
+      "source": "0xfffffff00b6186e4",
+      "target": "0xfffffff00a70dbcc",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI4stopEP9IOService",
+      "source": "0xfffffff00b6186ec",
+      "target": "0xfffffff00a70b334",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI5closeEP9IOServicej",
+      "source": "0xfffffff00b6186f4",
+      "target": "0xfffffff00a70e104",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI5startEP9IOService",
+      "source": "0xfffffff00b6186fc",
+      "target": "0xfffffff00a8e13f4",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI6PMstopEv",
+      "source": "0xfffffff00b618704",
+      "target": "0xfffffff00a710828",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI6attachEP9IOService",
+      "source": "0xfffffff00b61870c",
+      "target": "0xfffffff00a709e68",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI7messageEjP9IOServicePv",
+      "source": "0xfffffff00b618714",
+      "target": "0xfffffff00a70d678",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCI9terminateEj",
+      "source": "0xfffffff00b61871c",
+      "target": "0xfffffff00a70b2b4",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCIC2EPK11OSMetaClass",
+      "source": "0xfffffff00b618724",
+      "target": "0xfffffff00a8e124c",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN12AppleUSBXHCID2Ev",
+      "source": "0xfffffff00b61872c",
+      "target": "0xfffffff00a8e12bc",
+      "owner": "com.apple.driver.usb.AppleUSBXHCI"
+    },
+    {
+      "symbol": "__ZN15IOAcceleratorESC2EPK11OSMetaClass",
+      "source": "0xfffffff00b5c62e8",
+      "target": "0xfffffff00a14d990",
+      "owner": "com.apple.iokit.IOGPUFamily"
+    },
+    {
+      "symbol": "__ZN15IOAcceleratorESD2Ev",
+      "source": "0xfffffff00b5c62f0",
+      "target": "0xfffffff00a14da00",
+      "owner": "com.apple.iokit.IOGPUFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy13setPropertiesEP8OSObject",
+      "source": "0xfffffff00b5d7d4c",
+      "target": "0xfffffff00a290038",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque168_183070Ev",
+      "source": "0xfffffff00b5d7d54",
+      "target": "0xfffffff00a2978f4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque169_175910Ev",
+      "source": "0xfffffff00b5d7d5c",
+      "target": "0xfffffff00a2978fc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque170_100806Ev",
+      "source": "0xfffffff00b5d7d64",
+      "target": "0xfffffff00a297904",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque171_145616Ev",
+      "source": "0xfffffff00b5d7d6c",
+      "target": "0xfffffff00a28a9a0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque172_149560Ev",
+      "source": "0xfffffff00b5d7d74",
+      "target": "0xfffffff00a28cc44",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque173_126335Ev",
+      "source": "0xfffffff00b5d7d7c",
+      "target": "0xfffffff00a28cd70",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque174_143760Ev",
+      "source": "0xfffffff00b5d7d84",
+      "target": "0xfffffff00a28cd78",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque175_310413Ev",
+      "source": "0xfffffff00b5d7d8c",
+      "target": "0xfffffff00a28cdb4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque176_112392Ev",
+      "source": "0xfffffff00b5d7d94",
+      "target": "0xfffffff00a28cde8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque177_336970Ev",
+      "source": "0xfffffff00b5d7d9c",
+      "target": "0xfffffff00a290308",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque178_127563Ev",
+      "source": "0xfffffff00b5d7da4",
+      "target": "0xfffffff00a28d864",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque179_433481Ev",
+      "source": "0xfffffff00b5d7dac",
+      "target": "0xfffffff00a28db74",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque180_105551Ev",
+      "source": "0xfffffff00b5d7db4",
+      "target": "0xfffffff00a28e37c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque181_104259Ev",
+      "source": "0xfffffff00b5d7dbc",
+      "target": "0xfffffff00a28fd3c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque182_163895Ev",
+      "source": "0xfffffff00b5d7dc4",
+      "target": "0xfffffff00a293fac",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque183_122311Ev",
+      "source": "0xfffffff00b5d7dcc",
+      "target": "0xfffffff00a294088",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque184_100232Ev",
+      "source": "0xfffffff00b5d7dd4",
+      "target": "0xfffffff00a297910",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque185_166234Ev",
+      "source": "0xfffffff00b5d7ddc",
+      "target": "0xfffffff00a29351c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque188_200749Ev",
+      "source": "0xfffffff00b5d7de4",
+      "target": "0xfffffff00a293d08",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque189_315084Ev",
+      "source": "0xfffffff00b5d7dec",
+      "target": "0xfffffff00a28cdc4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque191_171191Ev",
+      "source": "0xfffffff00b5d7df4",
+      "target": "0xfffffff00a293e44",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque192_264785Ev",
+      "source": "0xfffffff00b5d7dfc",
+      "target": "0xfffffff00a293ea8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque193_111829Ev",
+      "source": "0xfffffff00b5d7e04",
+      "target": "0xfffffff00a29353c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque194_116034Ev",
+      "source": "0xfffffff00b5d7e0c",
+      "target": "0xfffffff00a293748",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque195_184838Ev",
+      "source": "0xfffffff00b5d7e14",
+      "target": "0xfffffff00a293aa8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque196_109499Ev",
+      "source": "0xfffffff00b5d7e1c",
+      "target": "0xfffffff00a293c84",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque197_374540Ev",
+      "source": "0xfffffff00b5d7e24",
+      "target": "0xfffffff00a2936a4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque198_131021Ev",
+      "source": "0xfffffff00b5d7e2c",
+      "target": "0xfffffff00a2923b8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque199_217438Ev",
+      "source": "0xfffffff00b5d7e34",
+      "target": "0xfffffff00a2923c8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque200_165201Ev",
+      "source": "0xfffffff00b5d7e3c",
+      "target": "0xfffffff00a2923d8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque201_197509Ev",
+      "source": "0xfffffff00b5d7e44",
+      "target": "0xfffffff00a292508",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque202_183060Ev",
+      "source": "0xfffffff00b5d7e4c",
+      "target": "0xfffffff00a2923f8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque203_115630Ev",
+      "source": "0xfffffff00b5d7e54",
+      "target": "0xfffffff00a2923e8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque204_169029Ev",
+      "source": "0xfffffff00b5d7e5c",
+      "target": "0xfffffff00a292428",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque205_104749Ev",
+      "source": "0xfffffff00b5d7e64",
+      "target": "0xfffffff00a292408",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque206_110667Ev",
+      "source": "0xfffffff00b5d7e6c",
+      "target": "0xfffffff00a292418",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque207_106009Ev",
+      "source": "0xfffffff00b5d7e74",
+      "target": "0xfffffff00a292458",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque208_155571Ev",
+      "source": "0xfffffff00b5d7e7c",
+      "target": "0xfffffff00a292494",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque209_129156Ev",
+      "source": "0xfffffff00b5d7e84",
+      "target": "0xfffffff00a2924a4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque210_132058Ev",
+      "source": "0xfffffff00b5d7e8c",
+      "target": "0xfffffff00a2924f8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque211_144594Ev",
+      "source": "0xfffffff00b5d7e94",
+      "target": "0xfffffff00a292510",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque212_128576Ev",
+      "source": "0xfffffff00b5d7e9c",
+      "target": "0xfffffff00a29272c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque213_229343Ev",
+      "source": "0xfffffff00b5d7ea4",
+      "target": "0xfffffff00a291088",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque215_385862Ev",
+      "source": "0xfffffff00b5d7eac",
+      "target": "0xfffffff00a29791c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque217_221667Ev",
+      "source": "0xfffffff00b5d7eb4",
+      "target": "0xfffffff00a292e88",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque218_143571Ev",
+      "source": "0xfffffff00b5d7ebc",
+      "target": "0xfffffff00a292f78",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque219_197673Ev",
+      "source": "0xfffffff00b5d7ec4",
+      "target": "0xfffffff00a293094",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque220_192223Ev",
+      "source": "0xfffffff00b5d7ecc",
+      "target": "0xfffffff00a28ab74",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque221_266398Ev",
+      "source": "0xfffffff00b5d7ed4",
+      "target": "0xfffffff00a28acb4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque222_197832Ev",
+      "source": "0xfffffff00b5d7edc",
+      "target": "0xfffffff00a297928",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque223_319690Ev",
+      "source": "0xfffffff00b5d7ee4",
+      "target": "0xfffffff00a297938",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque224_140263Ev",
+      "source": "0xfffffff00b5d7eec",
+      "target": "0xfffffff00a28d9b0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque225_145745Ev",
+      "source": "0xfffffff00b5d7ef4",
+      "target": "0xfffffff00a296e38",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque226_170734Ev",
+      "source": "0xfffffff00b5d7efc",
+      "target": "0xfffffff00a296e44",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque227_154445Ev",
+      "source": "0xfffffff00b5d7f04",
+      "target": "0xfffffff00a296e54",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque228_121163Ev",
+      "source": "0xfffffff00b5d7f0c",
+      "target": "0xfffffff00a297948",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque230_374177Ev",
+      "source": "0xfffffff00b5d7f14",
+      "target": "0xfffffff00a297968",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque231_131072Ev",
+      "source": "0xfffffff00b5d7f1c",
+      "target": "0xfffffff00a297978",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque232_101963Ev",
+      "source": "0xfffffff00b5d7f24",
+      "target": "0xfffffff00a297988",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque233_115208Ev",
+      "source": "0xfffffff00b5d7f2c",
+      "target": "0xfffffff00a297998",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque234_137146Ev",
+      "source": "0xfffffff00b5d7f34",
+      "target": "0xfffffff00a2979a8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque235_113549Ev",
+      "source": "0xfffffff00b5d7f3c",
+      "target": "0xfffffff00a2979b8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque236_227444Ev",
+      "source": "0xfffffff00b5d7f44",
+      "target": "0xfffffff00a2979c8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque237_151608Ev",
+      "source": "0xfffffff00b5d7f4c",
+      "target": "0xfffffff00a2979d8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque238_131083Ev",
+      "source": "0xfffffff00b5d7f54",
+      "target": "0xfffffff00a2979e8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque239_131923Ev",
+      "source": "0xfffffff00b5d7f5c",
+      "target": "0xfffffff00a296e64",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque240_164678Ev",
+      "source": "0xfffffff00b5d7f64",
+      "target": "0xfffffff00a296f30",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque241_113546Ev",
+      "source": "0xfffffff00b5d7f6c",
+      "target": "0xfffffff00a2933c8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque242_222763Ev",
+      "source": "0xfffffff00b5d7f74",
+      "target": "0xfffffff00a295794",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque243_205489Ev",
+      "source": "0xfffffff00b5d7f7c",
+      "target": "0xfffffff00a295618",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque244_134953Ev",
+      "source": "0xfffffff00b5d7f84",
+      "target": "0xfffffff00a295648",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque245_202120Ev",
+      "source": "0xfffffff00b5d7f8c",
+      "target": "0xfffffff00a292438",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque246_173878Ev",
+      "source": "0xfffffff00b5d7f94",
+      "target": "0xfffffff00a292448",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque247_114716Ev",
+      "source": "0xfffffff00b5d7f9c",
+      "target": "0xfffffff00a295658",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque248_129298Ev",
+      "source": "0xfffffff00b5d7fa4",
+      "target": "0xfffffff00a295668",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque249_125323Ev",
+      "source": "0xfffffff00b5d7fac",
+      "target": "0xfffffff00a295678",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque250_276959Ev",
+      "source": "0xfffffff00b5d7fb4",
+      "target": "0xfffffff00a295688",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque251_156113Ev",
+      "source": "0xfffffff00b5d7fbc",
+      "target": "0xfffffff00a295628",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque252_170809Ev",
+      "source": "0xfffffff00b5d7fc4",
+      "target": "0xfffffff00a295638",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque254_126375Ev",
+      "source": "0xfffffff00b5d7fcc",
+      "target": "0xfffffff00a297a00",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque255_151821Ev",
+      "source": "0xfffffff00b5d7fd4",
+      "target": "0xfffffff00a28bdb8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque256_269051Ev",
+      "source": "0xfffffff00b5d7fdc",
+      "target": "0xfffffff00a28be50",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque259_118524Ev",
+      "source": "0xfffffff00b5d7fe4",
+      "target": "0xfffffff00a297a0c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque260_127296Ev",
+      "source": "0xfffffff00b5d7fec",
+      "target": "0xfffffff00a297a18",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque262_183416Ev",
+      "source": "0xfffffff00b5d7ff4",
+      "target": "0xfffffff00a297a44",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque263_161875Ev",
+      "source": "0xfffffff00b5d7ffc",
+      "target": "0xfffffff00a297a50",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque264_202160Ev",
+      "source": "0xfffffff00b5d8004",
+      "target": "0xfffffff00a297a5c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque266_170958Ev",
+      "source": "0xfffffff00b5d800c",
+      "target": "0xfffffff00a297a74",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque267_131593Ev",
+      "source": "0xfffffff00b5d8014",
+      "target": "0xfffffff00a297a80",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque268_147344Ev",
+      "source": "0xfffffff00b5d801c",
+      "target": "0xfffffff00a297a8c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque269_192935Ev",
+      "source": "0xfffffff00b5d8024",
+      "target": "0xfffffff00a297a98",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque270_105929Ev",
+      "source": "0xfffffff00b5d802c",
+      "target": "0xfffffff00a297aa4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque271_105578Ev",
+      "source": "0xfffffff00b5d8034",
+      "target": "0xfffffff00a297ab0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque272_101136Ev",
+      "source": "0xfffffff00b5d803c",
+      "target": "0xfffffff00a297abc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque273_138431Ev",
+      "source": "0xfffffff00b5d8044",
+      "target": "0xfffffff00a297ac8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque274_178343Ev",
+      "source": "0xfffffff00b5d804c",
+      "target": "0xfffffff00a297ad0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque275_311238Ev",
+      "source": "0xfffffff00b5d8054",
+      "target": "0xfffffff00a297ae0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque276_144887Ev",
+      "source": "0xfffffff00b5d805c",
+      "target": "0xfffffff00a297aec",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque277_207905Ev",
+      "source": "0xfffffff00b5d8064",
+      "target": "0xfffffff00a297afc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque278_284055Ev",
+      "source": "0xfffffff00b5d806c",
+      "target": "0xfffffff00a292da8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque279_214042Ev",
+      "source": "0xfffffff00b5d8074",
+      "target": "0xfffffff00a292da0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque280_158164Ev",
+      "source": "0xfffffff00b5d807c",
+      "target": "0xfffffff00a2978ec",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque281_129432Ev",
+      "source": "0xfffffff00b5d8084",
+      "target": "0xfffffff00a297b08",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque282_103584Ev",
+      "source": "0xfffffff00b5d808c",
+      "target": "0xfffffff00a297b10",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque283_145135Ev",
+      "source": "0xfffffff00b5d8094",
+      "target": "0xfffffff00a297b1c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque284_102501Ev",
+      "source": "0xfffffff00b5d809c",
+      "target": "0xfffffff00a297b28",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque285_171471Ev",
+      "source": "0xfffffff00b5d80a4",
+      "target": "0xfffffff00a297b34",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque286_121477Ev",
+      "source": "0xfffffff00b5d80ac",
+      "target": "0xfffffff00a297b40",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque287_110261Ev",
+      "source": "0xfffffff00b5d80b4",
+      "target": "0xfffffff00a297b4c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque288_178237Ev",
+      "source": "0xfffffff00b5d80bc",
+      "target": "0xfffffff00a297b54",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque289_235518Ev",
+      "source": "0xfffffff00b5d80c4",
+      "target": "0xfffffff00a297b64",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque290_361668Ev",
+      "source": "0xfffffff00b5d80cc",
+      "target": "0xfffffff00a297b6c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque291_100285Ev",
+      "source": "0xfffffff00b5d80d4",
+      "target": "0xfffffff00a297b7c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque292_368667Ev",
+      "source": "0xfffffff00b5d80dc",
+      "target": "0xfffffff00a297b8c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque293_119533Ev",
+      "source": "0xfffffff00b5d80e4",
+      "target": "0xfffffff00a297b9c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque294_230204Ev",
+      "source": "0xfffffff00b5d80ec",
+      "target": "0xfffffff00a297bac",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque295_144629Ev",
+      "source": "0xfffffff00b5d80f4",
+      "target": "0xfffffff00a297bbc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque296_165567Ev",
+      "source": "0xfffffff00b5d80fc",
+      "target": "0xfffffff00a297bcc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque297_144699Ev",
+      "source": "0xfffffff00b5d8104",
+      "target": "0xfffffff00a297bdc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque298_214493Ev",
+      "source": "0xfffffff00b5d810c",
+      "target": "0xfffffff00a297bec",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque299_102323Ev",
+      "source": "0xfffffff00b5d8114",
+      "target": "0xfffffff00a297bfc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque300_228840Ev",
+      "source": "0xfffffff00b5d811c",
+      "target": "0xfffffff00a297c0c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque301_100030Ev",
+      "source": "0xfffffff00b5d8124",
+      "target": "0xfffffff00a297c1c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque302_123941Ev",
+      "source": "0xfffffff00b5d812c",
+      "target": "0xfffffff00a297c2c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque303_209138Ev",
+      "source": "0xfffffff00b5d8134",
+      "target": "0xfffffff00a297c3c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque304_110681Ev",
+      "source": "0xfffffff00b5d813c",
+      "target": "0xfffffff00a297858",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque306_118548Ev",
+      "source": "0xfffffff00b5d8144",
+      "target": "0xfffffff00a290320",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque308_157774Ev",
+      "source": "0xfffffff00b5d814c",
+      "target": "0xfffffff00a290334",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque309_264320Ev",
+      "source": "0xfffffff00b5d8154",
+      "target": "0xfffffff00a290340",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque310_106180Ev",
+      "source": "0xfffffff00b5d815c",
+      "target": "0xfffffff00a290328",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque311_106794Ev",
+      "source": "0xfffffff00b5d8164",
+      "target": "0xfffffff00a297c44",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque314_206170Ev",
+      "source": "0xfffffff00b5d816c",
+      "target": "0xfffffff00a2923ac",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque315_100207Ev",
+      "source": "0xfffffff00b5d8174",
+      "target": "0xfffffff00a297c78",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque317_192019Ev",
+      "source": "0xfffffff00b5d817c",
+      "target": "0xfffffff00a290bdc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque318_201878Ev",
+      "source": "0xfffffff00b5d8184",
+      "target": "0xfffffff00a28d68c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque320_122564Ev",
+      "source": "0xfffffff00b5d818c",
+      "target": "0xfffffff00a297c84",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque321_180163Ev",
+      "source": "0xfffffff00b5d8194",
+      "target": "0xfffffff00a2940e0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque322_119200Ev",
+      "source": "0xfffffff00b5d819c",
+      "target": "0xfffffff00a297c90",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque323_100991Ev",
+      "source": "0xfffffff00b5d81a4",
+      "target": "0xfffffff00a291080",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque326_144138Ev",
+      "source": "0xfffffff00b5d81ac",
+      "target": "0xfffffff00a297c98",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque327_233580Ev",
+      "source": "0xfffffff00b5d81b4",
+      "target": "0xfffffff00a295884",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque328_232222Ev",
+      "source": "0xfffffff00b5d81bc",
+      "target": "0xfffffff00a295bc0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque329_163714Ev",
+      "source": "0xfffffff00b5d81c4",
+      "target": "0xfffffff00a295948",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque330_136307Ev",
+      "source": "0xfffffff00b5d81cc",
+      "target": "0xfffffff00a295de4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque331_104845Ev",
+      "source": "0xfffffff00b5d81d4",
+      "target": "0xfffffff00a295ef0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque332_116349Ev",
+      "source": "0xfffffff00b5d81dc",
+      "target": "0xfffffff00a296034",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque333_189183Ev",
+      "source": "0xfffffff00b5d81e4",
+      "target": "0xfffffff00a2961c4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque334_122668Ev",
+      "source": "0xfffffff00b5d81ec",
+      "target": "0xfffffff00a296b50",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque335_103936Ev",
+      "source": "0xfffffff00b5d81f4",
+      "target": "0xfffffff00a2957fc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque336_123480Ev",
+      "source": "0xfffffff00b5d81fc",
+      "target": "0xfffffff00a29580c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque337_212071Ev",
+      "source": "0xfffffff00b5d8204",
+      "target": "0xfffffff00a297ca0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque338_155111Ev",
+      "source": "0xfffffff00b5d820c",
+      "target": "0xfffffff00a297cac",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque339_466308Ev",
+      "source": "0xfffffff00b5d8214",
+      "target": "0xfffffff00a297cb4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque340_155226Ev",
+      "source": "0xfffffff00b5d821c",
+      "target": "0xfffffff00a294668",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque341_238289Ev",
+      "source": "0xfffffff00b5d8224",
+      "target": "0xfffffff00a297cbc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque342_192791Ev",
+      "source": "0xfffffff00b5d822c",
+      "target": "0xfffffff00a297cc8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque343_171831Ev",
+      "source": "0xfffffff00b5d8234",
+      "target": "0xfffffff00a295578",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque344_182456Ev",
+      "source": "0xfffffff00b5d823c",
+      "target": "0xfffffff00a297cd4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque345_100209Ev",
+      "source": "0xfffffff00b5d8244",
+      "target": "0xfffffff00a297cdc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque346_101225Ev",
+      "source": "0xfffffff00b5d824c",
+      "target": "0xfffffff00a297ce4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque347_103492Ev",
+      "source": "0xfffffff00b5d8254",
+      "target": "0xfffffff00a297cec",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque348_131044Ev",
+      "source": "0xfffffff00b5d825c",
+      "target": "0xfffffff00a297cf4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque349_120339Ev",
+      "source": "0xfffffff00b5d8264",
+      "target": "0xfffffff00a297d00",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque350_100169Ev",
+      "source": "0xfffffff00b5d826c",
+      "target": "0xfffffff00a297d10",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque351_117947Ev",
+      "source": "0xfffffff00b5d8274",
+      "target": "0xfffffff00a297d20",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque352_192513Ev",
+      "source": "0xfffffff00b5d827c",
+      "target": "0xfffffff00a297d30",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque353_181438Ev",
+      "source": "0xfffffff00b5d8284",
+      "target": "0xfffffff00a297d40",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque354_138004Ev",
+      "source": "0xfffffff00b5d828c",
+      "target": "0xfffffff00a28cf3c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque355_149885Ev",
+      "source": "0xfffffff00b5d8294",
+      "target": "0xfffffff00a28bcd0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque356_313714Ev",
+      "source": "0xfffffff00b5d829c",
+      "target": "0xfffffff00a28d7d0",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque357_105345Ev",
+      "source": "0xfffffff00b5d82a4",
+      "target": "0xfffffff00a297d4c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque360_117484Ev",
+      "source": "0xfffffff00b5d82ac",
+      "target": "0xfffffff00a296668",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque361_177585Ev",
+      "source": "0xfffffff00b5d82b4",
+      "target": "0xfffffff00a28ad08",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque362_175273Ev",
+      "source": "0xfffffff00b5d82bc",
+      "target": "0xfffffff00a297d58",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque363_152351Ev",
+      "source": "0xfffffff00b5d82c4",
+      "target": "0xfffffff00a297d64",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque364_167652Ev",
+      "source": "0xfffffff00b5d82cc",
+      "target": "0xfffffff00a292910",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque365_235792Ev",
+      "source": "0xfffffff00b5d82d4",
+      "target": "0xfffffff00a293278",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque367_111779Ev",
+      "source": "0xfffffff00b5d82dc",
+      "target": "0xfffffff00a28b408",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque368_110686Ev",
+      "source": "0xfffffff00b5d82e4",
+      "target": "0xfffffff00a2911dc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque369_142120Ev",
+      "source": "0xfffffff00b5d82ec",
+      "target": "0xfffffff00a291298",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque370_148486Ev",
+      "source": "0xfffffff00b5d82f4",
+      "target": "0xfffffff00a2912dc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque371_134980Ev",
+      "source": "0xfffffff00b5d82fc",
+      "target": "0xfffffff00a297d70",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque372_100634Ev",
+      "source": "0xfffffff00b5d8304",
+      "target": "0xfffffff00a297d7c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque373_197380Ev",
+      "source": "0xfffffff00b5d830c",
+      "target": "0xfffffff00a297d84",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque374_161462Ev",
+      "source": "0xfffffff00b5d8314",
+      "target": "0xfffffff00a297d8c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque376_112303Ev",
+      "source": "0xfffffff00b5d831c",
+      "target": "0xfffffff00a297d94",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque377_135624Ev",
+      "source": "0xfffffff00b5d8324",
+      "target": "0xfffffff00a293260",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy16opaque378_154060Ev",
+      "source": "0xfffffff00b5d832c",
+      "target": "0xfffffff00a29326c",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy18systemWillShutdownEj",
+      "source": "0xfffffff00b5d8334",
+      "target": "0xfffffff00a28bad8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy24applyStateRequest_248245EP26OriginalLegacyStateRequestb",
+      "source": "0xfffffff00b5d833c",
+      "target": "0xfffffff00a2931dc",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy25create_default_fb_surfaceEv",
+      "source": "0xfffffff00b5d8344",
+      "target": "0xfffffff00a290998",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy26completeCurrentSwap_136724Ev",
+      "source": "0xfffffff00b5d834c",
+      "target": "0xfffffff00a292394",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy27getDisplayDimensions_180353EPjS0_",
+      "source": "0xfffffff00b5d8354",
+      "target": "0xfffffff00a297a24",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy4initEP12OSDictionary",
+      "source": "0xfffffff00b5d835c",
+      "target": "0xfffffff00a289210",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacy5probeEP9IOServicePi",
+      "source": "0xfffffff00b5d8364",
+      "target": "0xfffffff00a289368",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacyC2EPK11OSMetaClass",
+      "source": "0xfffffff00b5d836c",
+      "target": "0xfffffff00a288c74",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZN25IOMobileFramebufferLegacyD2Ev",
+      "source": "0xfffffff00b5d8374",
+      "target": "0xfffffff00a288cac",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice12handleIsOpenEPK9IOService",
+      "source": "0xfffffff00b5ea678",
+      "target": "0xfffffff00a1ba258",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice15newSerialNumberEv",
+      "source": "0xfffffff00b5ea680",
+      "target": "0xfffffff00a1bab5c",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice16newVersionNumberEv",
+      "source": "0xfffffff00b5ea688",
+      "target": "0xfffffff00a1bab50",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice17newVendorIDNumberEv",
+      "source": "0xfffffff00b5ea690",
+      "target": "0xfffffff00a1bab38",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice18newProductIDNumberEv",
+      "source": "0xfffffff00b5ea698",
+      "target": "0xfffffff00a1bab44",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice19newLocationIDNumberEv",
+      "source": "0xfffffff00b5ea6a0",
+      "target": "0xfffffff00a1bb638",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice20newCountryCodeNumberEv",
+      "source": "0xfffffff00b5ea6a8",
+      "target": "0xfffffff00a1bb698",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice21newManufacturerStringEv",
+      "source": "0xfffffff00b5ea6b0",
+      "target": "0xfffffff00a1bab20",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice21newPrimaryUsageNumberEv",
+      "source": "0xfffffff00b5ea6b8",
+      "target": "0xfffffff00a20a378",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice21newSerialNumberStringEv",
+      "source": "0xfffffff00b5ea6c0",
+      "target": "0xfffffff00a1bb534",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice23newReportIntervalNumberEv",
+      "source": "0xfffffff00b5ea6c8",
+      "target": "0xfffffff00a1bbebc",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice23newVendorIDSourceNumberEv",
+      "source": "0xfffffff00b5ea6d0",
+      "target": "0xfffffff00a1bb68c",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice25newPrimaryUsagePageNumberEv",
+      "source": "0xfffffff00b5ea6d8",
+      "target": "0xfffffff00a20a410",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK11IOHIDDevice33getMemoryWithCurrentElementValuesEv",
+      "source": "0xfffffff00b5ea6e0",
+      "target": "0xfffffff00a1bb134",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "__ZNK12AppleUSBXDCI11getWorkLoopEv",
+      "source": "0xfffffff00b618734",
+      "target": "0xfffffff00a68f3f4",
+      "owner": "com.apple.driver.AppleUSBXDCI"
+    },
+    {
+      "symbol": "__ZNK12AppleUSBXHCI11getWorkLoopEv",
+      "source": "0xfffffff00b61873c",
+      "target": "0xfffffff00a70c230",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZNK12AppleUSBXHCI12handleIsOpenEPK9IOService",
+      "source": "0xfffffff00b618744",
+      "target": "0xfffffff00a70e040",
+      "owner": "com.apple.iokit.IOUSBHostFamily"
+    },
+    {
+      "symbol": "__ZNK25IOMobileFramebufferLegacy11getWorkLoopEv",
+      "source": "0xfffffff00b5d837c",
+      "target": "0xfffffff00a28cda8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "_muyu_touch_event_open",
+      "source": "0xfffffff00b5ea6e8",
+      "target": "0xfffffff00a1df65c",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "_muyu_touch_event_type",
+      "source": "0xfffffff00b5ea6f0",
+      "target": "0xfffffff00a1e89e8",
+      "owner": "com.apple.iokit.IOHIDFamily"
+    },
+    {
+      "symbol": "_native_legacy_ioav_color",
+      "source": "0xfffffff00b5d8384",
+      "target": "0xfffffff009f3c868",
+      "owner": "com.apple.iokit.IOAVFamily"
+    },
+    {
+      "symbol": "_native_legacy_ioav_timing",
+      "source": "0xfffffff00b5d838c",
+      "target": "0xfffffff009f3d4e8",
+      "owner": "com.apple.iokit.IOAVFamily"
+    },
+    {
+      "symbol": "_native_legacy_ioav_timing_colors",
+      "source": "0xfffffff00b5d8394",
+      "target": "0xfffffff009f3e9d8",
+      "owner": "com.apple.iokit.IOAVFamily"
+    },
+    {
+      "symbol": "_native_legacy_send_notification",
+      "source": "0xfffffff00b5d839c",
+      "target": "0xfffffff00a27e368",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "_native_legacy_set_refresh_properties",
+      "source": "0xfffffff00b5d83a4",
+      "target": "0xfffffff00a296ca8",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    },
+    {
+      "symbol": "_native_legacy_surface_allocate",
+      "source": "0xfffffff00b5d83ac",
+      "target": "0xfffffff00a42f464",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_create",
+      "source": "0xfffffff00b5d83b4",
+      "target": "0xfffffff00a444a68",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_descriptor",
+      "source": "0xfffffff00b5d83bc",
+      "target": "0xfffffff00a4330a4",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_format",
+      "source": "0xfffffff00b5d83c4",
+      "target": "0xfffffff00a433190",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_height",
+      "source": "0xfffffff00b5d83cc",
+      "target": "0xfffffff00a4331b4",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_id",
+      "source": "0xfffffff00b5d83d4",
+      "target": "0xfffffff00a43319c",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_plane_base",
+      "source": "0xfffffff00b5d83dc",
+      "target": "0xfffffff00a43325c",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_plane_stride",
+      "source": "0xfffffff00b5d83e4",
+      "target": "0xfffffff00a4337f0",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_planes",
+      "source": "0xfffffff00b5d83ec",
+      "target": "0xfffffff00a4331fc",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_stride",
+      "source": "0xfffffff00b5d83f4",
+      "target": "0xfffffff00a4331cc",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_surface_width",
+      "source": "0xfffffff00b5d83fc",
+      "target": "0xfffffff00a4331a8",
+      "owner": "com.apple.iokit.IOSurface"
+    },
+    {
+      "symbol": "_native_legacy_vsync_notify",
+      "source": "0xfffffff00b5d8404",
+      "target": "0xfffffff00a292ad4",
+      "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+    }
+  ],
+  "missing": {},
+  "stubbed": {
+    "com.apple.driver.AppleARMPlatform": {
+      "0xfffffff00aebdee4": 1,
+      "0xfffffff00aebdef4": 1,
+      "0xfffffff00b433e68": 1,
+      "0xfffffff00b4ca1d0": 1,
+      "0xfffffff00b4ca260": 1,
+      "0xfffffff00b4ca2e8": 1
+    },
+    "com.apple.driver.AppleARMWatchdogTimer": {
+      "0xfffffff00ad53f60": 1,
+      "0xfffffff00aebdee4": 1
+    },
+    "com.apple.driver.ApplePMGR": {
+      "0xfffffff00ad6e204": 1
+    },
+    "com.apple.driver.usb.AppleUSBXHCI": {
+      "0xfffffff00aec5fac": 1
+    },
+    "com.apple.iokit.IOCryptoAcceleratorFamily": {
+      "0xfffffff00aec5fe0": 1
+    },
+    "com.apple.iokit.IOGPUFamily": {
+      "0xfffffff00ae14d08": 1
+    },
+    "com.apple.iokit.IOPCIFamily": {
+      "0xfffffff00aec5fac": 1
+    },
+    "com.apple.iokit.IOSurface": {
+      "0xfffffff00b4b6724": 1
+    },
+    "com.apple.iokit.IOUSBHostFamily": {
+      "0xfffffff00b4bb63c": 1
+    },
+    "com.apple.security.AppleImage4": {
+      "0xfffffff00b5a3ba8": 1
+    },
+    "com.apple.security.Image4": {
+      "0xfffffff00b2a1694": 1,
+      "0xfffffff00b2a170c": 1,
+      "0xfffffff00b2a1778": 1,
+      "0xfffffff00b2a1798": 1
+    }
+  },
+  "stub_symbol": "_unixnu_fileset_unmapped",
+  "personalities_dropped": [
+    "com.apple.iokit.IOAccessoryManager",
+    "com.apple.iokit.IOPCIFamily",
+    "com.apple.iokit.IOSerialFamily",
+    "com.apple.driver.AppleUSBHostMergeProperties",
+    "com.apple.security.Image4",
+    "com.apple.driver.usb.AppleUSBHostPlatformProperties"
+  ],
+  "early_security_init": {
+    "com.apple.driver.AppleMobileFileIntegrity": "0xfffffe00092551ac"
+  },
+  "missing_address_space": "output collection",
+  "mapping_complete": true,
+  "runtime_qualified": false,
+  "loadable": false,
+  "candidate_bytes": 96256000,
+  "candidate_sha256": "776c969e036f18cc8de45d05e897574708b3d18f39bf2f5146c3285468efe6c7",
+  "kernelcache": "/Users/diannao/ipados27-muyu/reproduce/UniXNU/out/ipsw/24A446/kernelcache.decompressed",
+  "native": "/Users/diannao/ipados27-muyu/reproduce/UniXNU/out/muyu/ipados-27.0.1-24A446/muyu-gpu/tree/build/xnu/ios-obj/DEVELOPMENT_ARM64_BCM2837/mach.development.bcm2837.unstripped.noctf",
+  "map": "/Users/diannao/ipados27-muyu/reproduce/UniXNU/out/muyu/ipados-27.0.1-24A446/muyu-gpu/kernel/kernel.map.json",
+  "output": "/Users/diannao/ipados27-muyu/reproduce/UniXNU/out/muyu/ipados-27.0.1-24A446/muyu-gpu/kernel/kernel.macho",
+  "candidate_written": true,
+  "allow_missing": true,
+  "prelink_regression": {
+    "deferred_original_branches": []
+  },
+  "adreno_abi_sha256": "64656b3ae2260822ea4992afe9152d2e5acc1ac9fe7068f2a5d096afed6173d6"
+}

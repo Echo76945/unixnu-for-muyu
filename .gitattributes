@@ -7,3 +7,4 @@
 *.dbr binary
 *.exe binary
 *.dll binary
+build-inputs/gm171-20261219/logs/gm171/msgbuf.txt -whitespace

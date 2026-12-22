@@ -1,0 +1,87 @@
+{
+  "kernel_sha256": "776c969e036f18cc8de45d05e897574708b3d18f39bf2f5146c3285468efe6c7",
+  "kernel_bytes": 96256000,
+  "archive_sha256": "6209daee9299346fbef7257c182e6811805a5c0709f395d297713d12ee7f65b7",
+  "gop_revision": "2848d67262707487eabdfc2eca4a84da49348bd2",
+  "virtual_entries": 379,
+  "original_branches_verified": 270,
+  "constructor": {
+    "symbol": "__ZN25IOMobileFramebufferLegacyC2EPK11OSMetaClass",
+    "source": "0xfffffff00b5d836c",
+    "target": "0xfffffff00a288c74",
+    "owner": "com.apple.iokit.IOMobileGraphicsFamily"
+  },
+  "hid_deferred": false,
+  "device_tested": false,
+  "gop_touch_trace": {
+    "revision": "2848d67262707487eabdfc2eca4a84da49348bd2",
+    "source": "drivers/GopFramebuffer/NativeLegacyDisplay.cpp",
+    "source_sha256": "eaf132882462e9ac7af47ed3f52770d45b304dbaa94781cfe886b76e54a3e8c2",
+    "staged_source": "build/native-legacy-display/touch-trace/NativeLegacyDisplay.cpp",
+    "staged_sha256": "37eb3593ec7918ace7389878f8c63f1ef2ae8b2eabb7ebf1c1579ea13e690cdf",
+    "helper_sha256": "a67542f2520f919a08d5f16450c6b2c5928dead035954e5038b02f23249915d1"
+  },
+  "muyu_buttons27": true,
+  "muyu_button_profile": "keyboard-consumer-report2",
+  "muyu_touch27": {
+    "firmware_sha256": "358d7115e8be27926d57aaffbf2d0313edb810cc6b532869d17148fb00f918cd",
+    "firmware_bytes": 245760,
+    "transport": "geni-se4-poll",
+    "hid": "keyboard-digitizer",
+    "sampling": "native-point-table",
+    "event_service": "integrated-touchscreen",
+    "primary_usage": "digitizer-first",
+    "observer": "native-event-client",
+    "delivery": "backboard-queue-snapshot",
+    "liveness": "point-and-hid-progress",
+    "latency": "windowed-stage-histograms",
+    "swap_timing": "request-paired-copy-retire-timeout",
+    "touch_request_trace": "uncorrelated-input-and-request-stages"
+  },
+  "muyu_s0_cpu_probe": {
+    "profile": "single-core-post-copy-observation",
+    "boot_stages": [
+      "xnu-text-console",
+      "first-observed-gop-cpu-copy"
+    ],
+    "present": "0xfffffff00b5d84ec",
+    "sample": "0xfffffff00b5e6a64"
+  },
+  "amfi_stack_shift_site": "0xfffffff008136458",
+  "stack_shift_symbol": "0xfffffff007ded808",
+  "prelink_data_bindings": {
+    "0xfffffff007f873f0": {
+      "symbol": "_PE_arm_debug_panic_hook",
+      "target": "0xfffffff00b859120"
+    },
+    "0xfffffff0083586a8": {
+      "symbol": "_kext_assertions_enable",
+      "target": "0xfffffff00b8343d8"
+    }
+  },
+  "launch_policy": {
+    "startup": "0xfffffff00b22ab94",
+    "policy": "0xfffffff00b585820"
+  },
+  "display_trace": true,
+  "gui_sigbus": true,
+  "logo_process_hooks": {
+    "handler": "0xfffffff00b240178",
+    "snapshot": "0xfffffff00b2401f0",
+    "exec": [
+      "0xfffffff00b225c30"
+    ],
+    "exit": [
+      "0xfffffff00b2336d8"
+    ],
+    "panel": [
+      "0xfffffff00b5dfc8c",
+      "0xfffffff00b5dfd30"
+    ]
+  },
+  "logo_ui_trace": true,
+  "logo_workloops": true,
+  "logo_wait_dependencies": true,
+  "logo_receiver_workloop": true,
+  "logo_ui_history": true
+}

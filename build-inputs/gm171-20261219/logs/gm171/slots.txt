@@ -1,0 +1,879 @@
+#slot 0 t=0s muyu
+
+#slot 1 t=2s muyu
+
+#slot 2 t=4s muyu
+
+#slot 3 t=6s muyu
+
+#slot 4 t=8s muyu
+
+#slot 5 t=10s muyu
+GPU3 GPU m7 G1/0/0/0>G0/1/0/1
+GPU4 X v0/0 o3 x3>0 cf8222800 R00000001 H8 P1/1
+GPU5 S zap
+GPU6 C10ok R1 I100000 F0 r1c/1c m1c/2 s400
+
+#slot 6 t=12s muyu
+GPU3 H0 Rc00015 r2b/33 b33 i0/0 j0 v0/0
+GPU4 P published (rounds skipped)
+GPU5 M a3.2/1.2 kffffff9d s0/0 r0 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 7 t=14s muyu
+GPU3 H2 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 8 t=16s muyu
+GPU3 H4 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 9 t=18s muyu
+GPU3 H6 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 10 t=20s muyu
+GPU3 H8 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 11 t=22s muyu
+GPU3 H10 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 12 t=24s muyu
+GPU3 H12 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 13 t=26s muyu
+GPU3 H14 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 14 t=28s muyu
+GPU3 H16 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 15 t=30s muyu
+GPU3 H18 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 16 t=32s muyu
+GPU3 H20 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 17 t=34s muyu
+GPU3 H22 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 18 t=36s muyu
+GPU3 H24 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 19 t=38s muyu
+GPU3 H26 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 20 t=40s muyu
+GPU3 H28 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 21 t=42s muyu
+GPU3 H30 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 22 t=44s muyu
+GPU3 H32 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 23 t=46s muyu
+GPU3 H34 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 24 t=48s muyu
+GPU3 H36 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/2
+GPU6 K0
+
+#slot 25 t=50s muyu
+GPU3 H38 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/3
+GPU6 K0
+
+#slot 26 t=52s muyu
+GPU3 H40 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/3
+GPU6 K0
+
+#slot 27 t=54s muyu
+GPU3 H42 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/3
+GPU6 K0
+
+#slot 28 t=56s muyu
+GPU3 H42 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/70
+GPU6 K0
+
+#slot 29 t=58s muyu
+GPU3 H44 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/76
+GPU6 K0
+
+#slot 30 t=60s muyu
+GPU3 H46 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/74
+GPU6 K0
+
+#slot 31 t=62s muyu
+GPU3 H48 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/77
+GPU6 K0
+
+#slot 32 t=64s muyu
+GPU3 H50 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/82
+GPU6 K0
+
+#slot 33 t=67s muyu
+GPU3 H52 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n0 d00:0/89
+GPU6 K0
+
+#slot 34 t=69s muyu
+GPU3 H54 R1 I0 F0 rd0/d0 f9 g1 s400 G0 q6 u0
+GPU4 S x0 c0 f0 l0/0 g14 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o0/0/0 n1 d00:0/102
+GPU6 K0
+
+#slot 35 t=71s muyu
+GPU3 H56 R1 I0 F0 r13b/13b fa g1 s400 G0 q7 u0
+GPU4 S backboF1 x61 c60 f0 l19/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/109
+GPU6 K0
+
+#slot 36 t=73s muyu
+GPU3 H58 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x70 c69 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/114
+GPU6 K0
+
+#slot 37 t=75s muyu
+GPU3 H60 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x70 c69 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/120
+GPU6 K0
+
+#slot 38 t=77s muyu
+GPU3 H62 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/132
+GPU6 K0
+
+#slot 39 t=79s muyu
+GPU3 H64 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/168
+GPU6 K0
+
+#slot 40 t=81s muyu
+GPU3 H66 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/175
+GPU6 K0
+
+#slot 41 t=83s muyu
+GPU3 H68 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/182
+GPU6 K0
+
+#slot 42 t=85s muyu
+GPU3 H70 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/191
+GPU6 K0
+
+#slot 43 t=87s muyu
+GPU3 H72 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/193
+GPU6 K0
+
+#slot 44 t=89s muyu
+GPU3 H74 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/203
+GPU6 K0
+
+#slot 45 t=91s muyu
+GPU3 H76 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/204
+GPU6 K0
+
+#slot 46 t=93s muyu
+GPU3 H78 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/204
+GPU6 K0
+
+#slot 47 t=95s muyu
+GPU3 H80 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/204
+GPU6 K0
+
+#slot 48 t=97s muyu
+GPU3 H80 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/208
+GPU6 K0
+
+#slot 49 t=99s muyu
+GPU3 H82 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/211
+GPU6 K0
+
+#slot 50 t=101s muyu
+GPU3 H84 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/212
+GPU6 K0
+
+#slot 51 t=103s muyu
+GPU3 H86 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/214
+GPU6 K0
+
+#slot 52 t=105s muyu
+GPU3 H88 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/214
+GPU6 K0
+
+#slot 53 t=107s muyu
+GPU3 H90 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/217
+GPU6 K0
+
+#slot 54 t=109s muyu
+GPU3 H92 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/216
+GPU6 K0
+
+#slot 55 t=111s muyu
+GPU3 H94 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/216
+GPU6 K0
+
+#slot 56 t=113s muyu
+GPU3 H96 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/216
+GPU6 K0
+
+#slot 57 t=115s muyu
+GPU3 H98 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 58 t=117s muyu
+GPU3 H100 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 59 t=119s muyu
+GPU3 H102 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 60 t=121s muyu
+GPU3 H104 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 61 t=123s muyu
+GPU3 H106 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 62 t=125s muyu
+GPU3 H108 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 63 t=127s muyu
+GPU3 H110 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 64 t=129s muyu
+GPU3 H112 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 65 t=131s muyu
+GPU3 H114 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/215
+GPU6 K0
+
+#slot 66 t=133s muyu
+GPU3 H116 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/223
+GPU6 K0
+
+#slot 67 t=135s muyu
+GPU3 H118 R1 I0 F0 r1c3/1c3 fc g1 s400 G0 q9 u0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/232
+GPU6 K0
+
+#slot 68 t=137s muyu
+GPU3 H120 Re30df7 r1e3/207 b1e7 id5a000/1ef j0 vd5a0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/232
+GPU6 K0
+
+#slot 69 t=139s muyu
+GPU3 H120 Re30df7 r1e3/207 b1e7 id5a000/1ef j0 vd5a0
+GPU4 S backboF1 x72 c71 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o1/0/0 n1 d00:0/232
+GPU6 K0
+
+#slot 70 t=141s muyu
+GPU3 H120 Re30df7 r1e3/207 b1e7 id5a000/1ef j0 vd5a0
+GPU4 S iconseP0 x182 c179 f0 l3/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o3/0/0 n3 d00:0/244
+GPU6 K0
+
+#slot 71 t=143s muyu
+GPU3 H122 R1 I0 F0 r7db/7db fd g1 s400 G0 q40 u0
+GPU4 S iconseP0 x1050 c1047 f0 l3/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o3/0/0 n3 d00:0/259
+GPU6 K0
+
+#slot 72 t=145s muyu
+GPU3 H124 R1 I0 F0 r1192/1192 fd g1 s400 G0 q76 u0
+GPU4 S MercurP1 x1897 c1892 f0 l3/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/278
+GPU6 K0
+
+#slot 73 t=147s muyu
+GPU3 H126 R1 I0 F0 r589/589 fa7 g1 s400 G0 q205 u0
+GPU4 S MercurP1 x1897 c1892 f0 l3/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/278
+GPU6 K0
+
+#slot 74 t=149s muyu
+GPU3 H126 R1 I0 F0 r589/589 fa7 g1 s400 G0 q205 u0
+GPU4 S MercurP1 x10611 c10606 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/272
+GPU6 K0
+
+#slot 75 t=151s muyu
+GPU3 H128 R1 I0 F0 rc57/c57 f1b4 g1 s400 G0 q673 u0
+GPU4 S MercurP1 x15235 c15230 f0 l13/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/282
+GPU6 K0
+
+#slot 76 t=153s muyu
+GPU3 H130 R1 I0 F0 r153f/153f f1b4 g1 s400 G0 q827 u
+GPU4 S MercurP1 x20285 c20280 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/287
+GPU6 K0
+
+#slot 77 t=155s muyu
+GPU3 H132 R1 I0 F0 r7fb/7fb f1b4 g1 s400 G0 q1018 u0
+GPU4 S MercurP1 x25651 c25646 f0 l19/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/291
+GPU6 K0
+
+#slot 78 t=157s muyu
+GPU3 H134 R1 I0 F0 r1ad7/1ad7 f1b4 g1 s400 G0 q1089
+GPU4 S MercurP1 x28181 c28177 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/292
+GPU6 K0
+
+#slot 79 t=159s muyu
+GPU3 H136 R1 I0 F0 r1ad7/1ad7 f1b4 g1 s400 G0 q1089
+GPU4 S MercurP1 x28403 c28399 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/293
+GPU6 K0
+
+#slot 80 t=161s muyu
+GPU3 H138 Ref9437 r1f1a/1f3e b1f1e i2bc7c0/2d14 j0 v
+GPU4 S MercurP1 x28572 c28568 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/294
+GPU6 K0
+
+#slot 81 t=163s muyu
+GPU3 H140 R1 I0 F0 r6ae/6ae f42a g1 s400 G0 q1210 u0
+GPU4 S MercurP1 x28720 c28716 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/295
+GPU6 K0
+
+#slot 82 t=165s muyu
+GPU3 H142 R1 I0 F0 rb1b/b1b f46d g1 s400 G0 q1310 u0
+GPU4 S MercurP1 x29144 c29140 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/296
+GPU6 K0
+
+#slot 83 t=167s muyu
+GPU3 H144 R1 I0 F0 r1533/1533 f493 g1 s400 G0 q1348
+GPU4 S MercurP1 x29353 c29349 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/296
+GPU6 K0
+
+#slot 84 t=169s muyu
+GPU3 H146 R1 I0 F0 r1df7/1df7 f4b4 g1 s400 G0 q1381
+GPU4 S MercurP1 x29432 c29428 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/296
+GPU6 K0
+
+#slot 85 t=171s muyu
+GPU3 H148 R1 I0 F0 r6ff/6ff f4d6 g1 s400 G0 q1415 u0
+GPU4 S MercurP1 x29503 c29499 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/295
+GPU6 K0
+
+#slot 86 t=174s muyu
+GPU3 H150 R1 I0 F0 rda3/da3 f4ef g1 s400 G0 q1440 u0
+GPU4 S MercurP1 x29560 c29556 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/295
+GPU6 K0
+
+#slot 87 t=176s muyu
+GPU3 H152 R1 I0 F0 r1843/1843 f517 g1 s400 G0 q1480
+GPU4 S MercurP1 x29644 c29640 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/295
+GPU6 K0
+
+#slot 88 t=178s muyu
+GPU3 H154 R1 I0 F0 r1c59/1c59 f52d g1 s400 G0 q1504
+GPU4 S MercurP1 x30057 c30053 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/297
+GPU6 K0
+
+#slot 89 t=180s muyu
+GPU3 H156 R1 I0 F0 r1e79/1e79 f535 g1 s400 G0 q1512
+GPU4 S MercurP1 x30245 c30241 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/299
+GPU6 K0
+
+#slot 90 t=182s muyu
+GPU3 H158 Re30de7 r13b5/13d9 b13b9 i4e1000/2f2 j0 v4
+GPU4 S MercurP1 x30783 c30779 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/299
+GPU6 K0
+
+#slot 91 t=184s muyu
+GPU3 H160 R1 I0 F0 r1d25/1d25 f541 g1 s400 G0 q1577
+GPU4 S MercurP1 x31749 c31745 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/299
+GPU6 K0
+
+#slot 92 t=186s muyu
+GPU3 H162 R1 I0 F0 ra50/a50 f576 g1 s400 G0 q1631 u0
+GPU4 S MercurP1 x32254 c32250 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o5/0/0 n5 d00:0/301
+GPU6 K0
+
+#slot 93 t=188s muyu
+GPU3 H164 R1 I0 F0 r1cba/1cba f576 g1 s400 G0 q1690
+GPU4 S WidgetP1 x32660 c32655 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/301
+GPU6 K0
+
+#slot 94 t=190s muyu
+GPU3 H166 R1 I0 F0 r84e/84e f576 g1 s400 G0 q1729 u0
+GPU4 S WidgetP1 x32797 c32792 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/302
+GPU6 K0
+
+#slot 95 t=192s muyu
+GPU3 H168 R1 I0 F0 r1442/1442 f576 g1 s400 G0 q1774
+GPU4 S WidgetP1 x32955 c32950 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/302
+GPU6 K0
+
+#slot 96 t=194s muyu
+GPU3 H170 R1 I0 F0 r1d8e/1d8e f576 g1 s400 G0 q1809
+GPU4 S WidgetP1 x33048 c33042 f20 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/302
+GPU6 K0
+
+#slot 97 t=196s muyu
+GPU3 H172 R1 I0 F0 r98f/98f f576 g1 s400 G0 q1950 u0
+GPU4 S WidgetP1 x36309 c36304 f0 l3/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/303
+GPU6 K0
+
+#slot 98 t=198s muyu
+GPU3 H174 R1 I0 F0 r1aa/1aa f576 g1 s400 G0 q2031 u0
+GPU4 S WidgetP1 x38814 c38809 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/302
+GPU6 K0
+
+#slot 99 t=200s muyu
+GPU3 H176 R1 I0 F0 r1aa/1aa f576 g1 s400 G0 q2031 u0
+GPU4 S WidgetP1 x39035 c39030 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/303
+GPU6 K0
+
+#slot 100 t=202s muyu
+GPU3 H178 R1 I0 F0 r1aa/1aa f576 g1 s400 G0 q2031 u0
+GPU4 S WidgetP1 x39039 c39034 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/303
+GPU6 K0
+
+#slot 101 t=204s muyu
+GPU3 H180 R1 I0 F0 r1aa/1aa f576 g1 s400 G0 q2031 u0
+GPU4 S WidgetP1 x39039 c39034 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/303
+GPU6 K0
+
+#slot 102 t=206s muyu
+GPU3 H182 R1 I0 F0 r1aa/1aa f576 g1 s400 G0 q2031 u0
+GPU4 S WidgetP1 x39039 c39034 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/303
+GPU6 K0
+
+#slot 103 t=208s muyu
+GPU3 H184 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39054 c39049 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/303
+GPU6 K0
+
+#slot 104 t=210s muyu
+GPU3 H186 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39122 c39117 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/307
+GPU6 K0
+
+#slot 105 t=212s muyu
+GPU3 H188 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/316
+GPU6 K0
+
+#slot 106 t=214s muyu
+GPU3 H190 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/321
+GPU6 K0
+
+#slot 107 t=216s muyu
+GPU3 H192 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/321
+GPU6 K0
+
+#slot 108 t=218s muyu
+GPU3 H194 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/321
+GPU6 K0
+
+#slot 109 t=220s muyu
+GPU3 H196 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/321
+GPU6 K0
+
+#slot 110 t=222s muyu
+GPU3 H198 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/320
+GPU6 K0
+
+#slot 111 t=224s muyu
+GPU3 H200 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/319
+GPU6 K0
+
+#slot 112 t=226s muyu
+GPU3 H202 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/319
+GPU6 K0
+
+#slot 113 t=228s muyu
+GPU3 H204 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/319
+GPU6 K0
+
+#slot 114 t=230s muyu
+GPU3 H206 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/319
+GPU6 K0
+
+#slot 115 t=232s muyu
+GPU3 H208 R1 I0 F0 r1ee/1ee f576 g1 s400 G0 q2032 u0
+GPU4 S WidgetP1 x39124 c39119 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 116 t=234s muyu
+GPU3 H210 R1 I0 F0 r6fa/6fa f576 g1 s400 G0 q2051 u0
+GPU4 S WidgetP1 x39311 c39306 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 117 t=236s muyu
+GPU3 H212 R1 I0 F0 r1b76/1b76 f576 g1 s400 G0 q2610
+GPU4 S WidgetP1 x40865 c40859 f4 l13/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/320
+GPU6 K0
+
+#slot 118 t=238s muyu
+GPU3 H214 R1 I0 F0 r898/898 f576 g1 s400 G0 q2656 u0
+GPU4 S WidgetP1 x41548 c41543 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 119 t=240s muyu
+GPU3 H216 R1 I0 F0 r1502/1502 f576 g1 s400 G0 q2697
+GPU4 S WidgetP1 x41893 c41888 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 120 t=242s muyu
+GPU3 H218 R1 I0 F0 r1cb6/1cb6 f576 g1 s400 G0 q2726
+GPU4 S WidgetP1 x41993 c41988 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 121 t=244s muyu
+GPU3 H220 R1 I0 F0 r976/976 f576 g1 s400 G0 q2774 u0
+GPU4 S WidgetP1 x42117 c42112 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/317
+GPU6 K0
+
+#slot 122 t=246s muyu
+GPU3 H222 R1 I0 F0 r14e2/14e2 f576 g1 s400 G0 q2817
+GPU4 S WidgetP1 x42222 c42217 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/317
+GPU6 K0
+
+#slot 123 t=248s muyu
+GPU3 H224 R1 I0 F0 r1dea/1dea f576 g1 s400 G0 q2851
+GPU4 S WidgetP1 x42291 c42286 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/316
+GPU6 K0
+
+#slot 124 t=250s muyu
+GPU3 H226 R1 I0 F0 r6ae/6ae f576 g1 s400 G0 q2884 u0
+GPU4 S WidgetP1 x42365 c42360 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/316
+GPU6 K0
+
+#slot 125 t=252s muyu
+GPU3 H228 R1 I0 F0 rbfe/bfe f576 g1 s400 G0 q2904 u0
+GPU4 S WidgetP1 x42427 c42422 f0 l3/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/316
+GPU6 K0
+
+#slot 126 t=254s muyu
+GPU3 H230 R1 I0 F0 r1774/1774 f576 g1 s400 G0 q2946
+GPU4 S WidgetP1 x42953 c42948 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/316
+GPU6 K0
+
+#slot 127 t=256s muyu
+GPU3 H232 R1 I0 F0 r1dd4/1dd4 f576 g1 s400 G0 q2970
+GPU4 S WidgetP1 x43320 c43315 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/319
+GPU6 K0
+
+#slot 128 t=258s muyu
+GPU3 H234 Re70dd7 r16f0/1714 b16f4 id5a000/3558 j0 v
+GPU4 S WidgetP1 x44265 c44260 f7 l19/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/321
+GPU6 K0
+
+#slot 129 t=260s muyu
+GPU3 H236 R1 I0 F0 r360/360 f576 g1 s400 G0 q3346 u0
+GPU4 S WidgetP1 x44619 c44614 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 130 t=262s muyu
+GPU3 H238 R1 I0 F0 rcdd/cdd f576 g1 s400 G0 q3380 u0
+GPU4 S WidgetP1 x45018 c45012 f4 l13/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 131 t=265s muyu
+GPU3 H240 R1 I0 F0 r13a8/13a8 f576 g1 s400 G0 q3405
+GPU4 S WidgetP1 x45379 c45374 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 132 t=267s muyu
+GPU3 H242 R1 I0 F0 r13ec/13ec f576 g1 s400 G0 q3406
+GPU4 S WidgetP1 x45482 c45477 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 133 t=269s muyu
+GPU3 H244 R1 I0 F0 r1c6c/1c6c f576 g1 s400 G0 q3437
+GPU4 S WidgetP1 x45812 c45807 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/320
+GPU6 K0
+
+#slot 134 t=271s muyu
+GPU3 H246 R1 I0 F0 r10d2/10d2 f576 g1 s400 G0 q4114
+GPU4 S WidgetP1 x47135 c47130 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/321
+GPU6 K0
+
+#slot 135 t=273s muyu
+GPU3 H248 Ref0dd7 r1eba/1ede b1ebe id5a000/515 j0 vd
+GPU4 S WidgetP1 x47602 c47597 f7 l19/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/319
+GPU6 K0
+
+#slot 136 t=275s muyu
+GPU3 H250 R1 I0 F0 ra4a/a4a f576 g1 s400 G0 q4203 u0
+GPU4 S WidgetP1 x47784 c47779 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 137 t=277s muyu
+GPU3 H252 R1 I0 F0 r1022/1022 f576 g1 s400 G0 q4225
+GPU4 S WidgetP1 x47846 c47841 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o6/0/0 n6 d00:0/318
+GPU6 K0
+
+#slot 138 t=279s muyu
+GPU3 H254 R1 I0 F0 r1b1a/1b1a f576 g1 s400 G0 q4264
+GPU4 S FitnesP1 x48154 c48149 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/321
+GPU6 K0
+
+#slot 139 t=281s muyu
+GPU3 H256 R1 I0 F0 r312/312 f576 g1 s400 G0 q4294 u0
+GPU4 S FitnesP1 x48337 c48332 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/322
+GPU6 K0
+
+#slot 140 t=283s muyu
+GPU3 H258 R1 I0 F0 ra3e/a3e f576 g1 s400 G0 q4321 u0
+GPU4 S FitnesP1 x48596 c48591 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/322
+GPU6 K0
+
+#slot 141 t=285s muyu
+GPU3 H260 R1 I0 F0 r1522/1522 f576 g1 s400 G0 q4362
+GPU4 S FitnesP1 x48855 c48850 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/322
+GPU6 K0
+
+#slot 142 t=287s muyu
+GPU3 H262 R1 I0 F0 r4a/4a f576 g1 s400 G0 q4404 u0
+GPU4 S FitnesP1 x49143 c49138 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/322
+GPU6 K0
+
+#slot 143 t=289s muyu
+GPU3 H264 Rc30d95 ra82/aa6 ba86 id5a000/10ff j0 vd5a
+GPU4 S FitnesP1 x49284 c49279 f7 l19/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/322
+GPU6 K0
+
+#slot 144 t=291s muyu
+GPU3 H266 R1 I0 F0 r118e/118e f576 g1 s400 G0 q4469
+GPU4 S FitnesP1 x49574 c49569 f0 l4/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/322
+GPU6 K0
+
+#slot 145 t=293s muyu
+GPU3 H268 R1 I0 F0 r1a52/1a52 f576 g1 s400 G0 q4502
+GPU4 S FitnesP1 x49760 c49755 f0 l17/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/324
+GPU6 K0
+
+#slot 146 t=295s muyu
+GPU3 H270 R1 I0 F0 r5a2/5a2 f576 g1 s400 G0 q4540 u0
+GPU4 S FitnesP1 x49955 c49950 f0 l6/0 g30 u0
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/0 n7 d00:0/322
+GPU6 K0
+
+#slot 147 t=297s muyu
+GPU3 H272 Ref0df7 rf96/fba bf9a id5a000/5bdd j0 vd5a
+GPU4 S FitnesP1 x50146 c50141 f7 l19/0 g30 u3
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/1 n7 d00:0/322
+GPU6 K0
+
+#slot 148 t=299s muyu
+GPU3 H274 R1 I0 F0 r1906/1906 f576 g1 s400 G0 q4613
+GPU4 S FitnesP1 x50506 c50501 f0 l6/0 g30 u3
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/1 n7 d00:0/322
+GPU6 K0
+
+#slot 149 t=301s muyu
+GPU3 H276 R1 I0 F0 r142/142 f576 g1 s400 G0 q4644 u0
+GPU4 S FitnesP1 x50817 c50812 f0 l3/0 g30 u3
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/1 n7 d00:0/322
+GPU6 K0

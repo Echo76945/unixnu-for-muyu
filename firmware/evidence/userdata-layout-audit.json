@@ -1,0 +1,276 @@
+{
+  "root": {
+    "path": "..\\07-dataseed\\muyu-24A446-root-unixnu.raw.img",
+    "manifest_version": 2,
+    "image_bytes": 15753805824,
+    "manifest_sha256": "ebf57107c50274b8e05ce0c39a15901329e54e76d9ea351a4d637c3bd1639b07",
+    "entries": [
+      {
+        "name": "OS",
+        "offset": 1048576,
+        "size": 9613344768,
+        "block_size": 512,
+        "flags": 1,
+        "sha256": "8a12cdad43f8f0d33dadcf01a800a560222baf40c05f71374c460ba57ba3a739",
+        "content_verified": true,
+        "apfs_offset": 0,
+        "apfs": {
+          "label": "OS",
+          "uuid": "b58be523-cd42-46ce-b575-2efec3119354",
+          "xid": 463,
+          "block_count": 2347008,
+          "bytes": 9613344768,
+          "checkpoint_block": 18474,
+          "scanned_bytes": 134217728,
+          "volumes": [
+            {
+              "fs_oid": 1026,
+              "error": "no checksum-valid superblock found"
+            }
+          ]
+        }
+      },
+      {
+        "name": "SystemOS",
+        "offset": 9614393344,
+        "size": 6016729088,
+        "block_size": 512,
+        "flags": 1,
+        "sha256": "d5b4873d35c85f96eaafaa31c59602b485afe33b5067eff1af67ba31204cdb4a",
+        "content_verified": true,
+        "apfs_offset": 0,
+        "apfs": {
+          "label": "SystemOS",
+          "uuid": "20a2237e-f6c1-4839-89ad-71233f1d16d8",
+          "xid": 16,
+          "block_count": 1468928,
+          "bytes": 6016729088,
+          "checkpoint_block": 61543,
+          "scanned_bytes": 134217728,
+          "volumes": [
+            {
+              "fs_oid": 1026,
+              "error": "no checksum-valid superblock found"
+            }
+          ]
+        }
+      },
+      {
+        "name": "OS.vroot",
+        "offset": 15631122432,
+        "size": 75104256,
+        "block_size": 4096,
+        "flags": 3,
+        "sha256": "bceb017ee61bccb1367a19e8fd0cb378c77aa7db93c7aa56450b99a6de1e776f",
+        "content_verified": true,
+        "envelope_prefix_hex": "8501abb9ebd4eaec5fa03b5b719267121f6329d62e7dae5b98fd91e961c8ed32"
+      },
+      {
+        "name": "SystemOS.vroot",
+        "offset": 15706619904,
+        "size": 47005696,
+        "block_size": 4096,
+        "flags": 3,
+        "sha256": "eccdb04b06e2eac64ce279d0326356c068b41c6f700b59df27ed70baa3183156",
+        "content_verified": true,
+        "envelope_prefix_hex": "4c0158044a2c0a7688940294fe1f9cf28fef8138f5b3268c518eb3b0a51bc5d9"
+      }
+    ]
+  },
+  "boots": [
+    {
+      "path": "..\\02-img\\gm171-m6e-gpu-port-v3-8g-rebuilt-24A446.img",
+      "sha256": "9a0ef7ae0d3d958beafc834dbda574985d87afaf37bd4cac488987706c6c86e7",
+      "uefi_sha256": "7dea4f4fb4a3cc8517a82b3c323febb38c6c98b3630f7ac0daaed5c0b1ce5e92",
+      "menu": {
+        "version": 1,
+        "boot": {
+          "timeout": 0,
+          "default": "xnu-console"
+        },
+        "kits": {
+          "autoload": false
+        },
+        "entry": [
+          {
+            "id": "xnu",
+            "title": "Muyu 24A446 verified UFS boot",
+            "type": "xnu",
+            "path": "Payloads/kernel.macho",
+            "initrd": "Payloads/scratch-data.img",
+            "args": "debug=0x14e -disable_aslr use_contiguous_hint=0 native-ufs-allow-unverified=0 native-ufs-diagnostics=1 native-ufs-smmu-takeover=1 muyu-source-storage=1 native-ufs-root=1 kt_fixed_zones=120 sheng-vsync=60 -apfs_shared_datavolume offline-key-events=1 muyu-buttons=1 sheng-log=0 sheng-data-persist=0 muyu-root-partition=unixnu sheng-aks=1 sheng-aks-sls=3 sheng-disable-watchdogd=1 wdt=-1 sheng-smp=0 muyu-touch-drv=1 sheng-lite=1 armcpu-spi-ipi=1 -no_slto_panic ml-timeout-lock-panic-scale=40 sheng-gpu-power=9 sheng-gpu-metal=2 sheng-gpu-addon=1 gpu-pool=1 sheng-gpu-owned-coherent=1 sheng-gpu-preempt=2 sheng-gpu-dcvs=1 sheng-fb-gpu=1 sheng-fb-bgra=1 smp=1 usb=1 uke-aks-wrap=1 sheng-backlight=1"
+          },
+          {
+            "id": "reset",
+            "title": "Restart",
+            "type": "action",
+            "action": "reset"
+          },
+          {
+            "id": "shutdown",
+            "title": "Power off",
+            "type": "action",
+            "action": "shutdown"
+          },
+          {
+            "id": "xnu-console",
+            "title": "Muyu 24A446 Novatek touch test",
+            "type": "xnu",
+            "path": "Payloads/kernel.macho",
+            "initrd": "Payloads/scratch-data.img",
+            "args": "debug=0x14e -disable_aslr use_contiguous_hint=0 native-ufs-allow-unverified=0 native-ufs-diagnostics=1 native-ufs-smmu-takeover=1 muyu-source-storage=1 native-ufs-root=1 kt_fixed_zones=120 sheng-vsync=60 -apfs_shared_datavolume offline-key-events=1 muyu-buttons=1 sheng-log=0 sheng-data-persist=0 muyu-root-partition=unixnu sheng-aks=1 sheng-aks-sls=3 sheng-disable-watchdogd=1 wdt=-1 sheng-smp=0 muyu-touch-drv=1 sheng-lite=1 armcpu-spi-ipi=1 -no_slto_panic ml-timeout-lock-panic-scale=40 sheng-gpu-power=9 sheng-gpu-metal=2 sheng-gpu-addon=1 gpu-pool=1 sheng-gpu-owned-coherent=1 sheng-gpu-preempt=2 sheng-gpu-dcvs=1 sheng-fb-gpu=1 sheng-fb-bgra=1 smp=1 usb=1 uke-aks-wrap=1 sheng-backlight=1"
+          }
+        ]
+      },
+      "adt": {
+        "root-matching": {
+          "IOProviderClass": "IOMedia",
+          "IOPropertyMatch": {
+            "UUID": "2F8E6EED-68D5-4261-B8A3-12571BAA2DD4"
+          }
+        },
+        "dram-base": 2147483648,
+        "dram-size": 8589934592,
+        "darwinboot-memory-size": 5100273664
+      },
+      "seed": {
+        "format": "DBRDISK1",
+        "logical_bytes": 2147483648,
+        "extents": 6,
+        "packed_bytes": 1265792,
+        "sha256": "fc63d2b369bee818fc876e802a393fde205a275490f23e5b26741880e05f35af"
+      },
+      "files": {
+        "EFI/UniXNU/Payloads/kernel.macho": {
+          "bytes": 96256000,
+          "sha256": "650927372fecc65c771b9049c061b9e20a92fe54256e4ea7b5639332956b1ec2"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.crypto-hmac.json": {
+          "bytes": 353,
+          "sha256": "10f0aa07e197dc7a0c50222a0395b12509c8577ec8d88755f56403e00afcafdf"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.adt": {
+          "bytes": 14372,
+          "sha256": "ed09082a44db69ae9d9a9b6b024278ae74e6f43b16f879edb7ad17cff698e18d"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.trustcache": {
+          "bytes": 88688,
+          "sha256": "8049594146a7258fa5aed4ce02dfc704298a1381234c768b5128d744ed502c18"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.vroot": {
+          "bytes": 1152,
+          "sha256": "e0787c6c86441714f090642594c97dee5b8bfb472278823bcde1cfa9a8a3b46b"
+        },
+        "EFI/UniXNU/Payloads/scratch-data.img": {
+          "bytes": 1265792,
+          "sha256": "fc63d2b369bee818fc876e802a393fde205a275490f23e5b26741880e05f35af"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.gpuaddon": {
+          "bytes": 25004496,
+          "sha256": "f6f90fa09cca1e361a57057d6f50d818e8d37af86df3b99311eea869d68d0d01"
+        },
+        "EFI/UniXNU/unixnu.toml": {
+          "bytes": 1937,
+          "sha256": "ab5926ad50974af8f68c6b820f584ec8acc9e33817ad619f2672ff0afee4431c"
+        }
+      }
+    },
+    {
+      "path": "..\\08-gpu\\muyu-uke-gpu-gm171-20261219\\images\\cycle-gm171-coherent-noautoreset.img",
+      "sha256": "748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f",
+      "uefi_sha256": "01874be85f0bc62bcea637f8ac4a071fa4c995f3b07867b13a551d397b3261fc",
+      "menu": {
+        "version": 1,
+        "boot": {
+          "timeout": 0,
+          "default": "xnu-console"
+        },
+        "kits": {
+          "autoload": false
+        },
+        "entry": [
+          {
+            "id": "xnu",
+            "title": "Muyu 24A446 verified UFS boot",
+            "type": "xnu",
+            "path": "Payloads/kernel.macho",
+            "initrd": "Payloads/scratch-data.img",
+            "args": "sheng-data-persist=2 sheng-log=1 debug=0x14e -disable_aslr use_contiguous_hint=0 native-ufs-diagnostics=1 kt_fixed_zones=120 sheng-vsync=60 -apfs_shared_datavolume sheng-aks=1 sheng-disable-watchdogd=1 wdt=-1 sheng-smp=0 sheng-lite=1 -no_slto_panic ml-timeout-lock-panic-scale=40 muyu-source-storage=1 native-ufs-root=1 native-ufs-smmu-takeover=1 native-ufs-allow-unverified=0 muyu-cryptex-view=1 offline-mobile-graphics-load=1 offline-legacy-register=1 offline-legacy-phase=4 offline-legacy-gop=1 offline-legacy-unit-scale=2 offline-legacy-pm=1 offline-legacy-validate=1 offline-legacy-transfer=1 offline-legacy-cpu-present=1 offline-legacy-default-surface=1 sheng-aks-sls=3 offline-key-events=1 msgbuf=4194304 sheng-gpu-power=9 sheng-gpu-metal=2 sheng-gpu-addon=1 gpu-pool=1 sheng-gpu-owned-coherent=1 sheng-gpu-preempt=2 sheng-gpu-dcvs=1 sheng-fb-gpu=1 sheng-fb-bgra=1 smp=1 armcpu-spi-ipi=1 usb=1 uke-aks-wrap=1 sheng-backlight=1 appsync=1 muyu-buttons=1"
+          },
+          {
+            "id": "reset",
+            "title": "Restart",
+            "type": "action",
+            "action": "reset"
+          },
+          {
+            "id": "shutdown",
+            "title": "Power off",
+            "type": "action",
+            "action": "shutdown"
+          },
+          {
+            "id": "xnu-console",
+            "title": "Muyu 24A446 Novatek touch test",
+            "type": "xnu",
+            "path": "Payloads/kernel.macho",
+            "initrd": "Payloads/scratch-data.img",
+            "args": "sheng-data-persist=2 sheng-log=1 debug=0x14e -disable_aslr use_contiguous_hint=0 native-ufs-diagnostics=1 kt_fixed_zones=120 sheng-vsync=60 -apfs_shared_datavolume sheng-aks=1 sheng-disable-watchdogd=1 wdt=-1 sheng-smp=0 sheng-lite=1 -no_slto_panic ml-timeout-lock-panic-scale=40 muyu-source-storage=1 native-ufs-root=1 native-ufs-smmu-takeover=1 native-ufs-allow-unverified=0 muyu-cryptex-view=1 offline-mobile-graphics-load=1 offline-legacy-register=1 offline-legacy-phase=4 offline-legacy-gop=1 offline-legacy-unit-scale=2 offline-legacy-pm=1 offline-legacy-validate=1 offline-legacy-transfer=1 offline-legacy-cpu-present=1 offline-legacy-default-surface=1 muyu-touch-drv=1 sheng-aks-sls=3 offline-key-events=1 msgbuf=4194304 sheng-gpu-power=9 sheng-gpu-metal=2 sheng-gpu-addon=1 gpu-pool=1 sheng-gpu-owned-coherent=1 sheng-gpu-preempt=2 sheng-gpu-dcvs=1 sheng-fb-gpu=1 sheng-fb-bgra=1 smp=1 armcpu-spi-ipi=1 usb=1 uke-aks-wrap=1 sheng-backlight=1 appsync=1 muyu-buttons=1"
+          }
+        ]
+      },
+      "adt": {
+        "root-matching": {
+          "IOProviderClass": "IOMedia",
+          "IOPropertyMatch": {
+            "UUID": "2F8E6EED-68D5-4261-B8A3-12571BAA2DD4"
+          }
+        },
+        "dram-base": 2147483648,
+        "dram-size": 2147483648,
+        "darwinboot-memory-size": 5100273664
+      },
+      "seed": {
+        "format": "DBRDISK1",
+        "logical_bytes": 8589934592,
+        "extents": 10,
+        "packed_bytes": 1478848,
+        "sha256": "88176027403c5c4f8a5f7bca8ddc81f38550e4908d656d756b2d739855375264"
+      },
+      "files": {
+        "EFI/UniXNU/Payloads/kernel.macho": {
+          "bytes": 96256000,
+          "sha256": "e0276631babf2eaa71e844358596f6aeb9f048b62fbad0201759e8bd8282dbd1"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.crypto-hmac.json": {
+          "bytes": 344,
+          "sha256": "802192c35972e864c2bc0cda5c804d248051a46a1af4c985b904b18c1781dad3"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.adt": {
+          "bytes": 14372,
+          "sha256": "d0867ddd3d4dffd40ead88bbd701ab23b4db0f94b04f1036f1e4522457391d46"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.trustcache": {
+          "bytes": 88612,
+          "sha256": "f1b2aa114438bb64017a08180adbc04c34921cf065db073ff177234010e1a7e3"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.vroot": {
+          "bytes": 1152,
+          "sha256": "e0787c6c86441714f090642594c97dee5b8bfb472278823bcde1cfa9a8a3b46b"
+        },
+        "EFI/UniXNU/Payloads/scratch-data.img": {
+          "bytes": 1478848,
+          "sha256": "88176027403c5c4f8a5f7bca8ddc81f38550e4908d656d756b2d739855375264"
+        },
+        "EFI/UniXNU/Payloads/kernel.macho.gpuaddon": {
+          "bytes": 25068160,
+          "sha256": "9b16c0fbb8a172d3c59df54ce64fddc2c4120e8ade9f9e6008b5fcce0f1332b9"
+        },
+        "EFI/UniXNU/unixnu.toml": {
+          "bytes": 2482,
+          "sha256": "215caed0c6f6f373566e130ce429e26c03b7fd148611ec1be1d212fe6e3fdb8b"
+        }
+      }
+    }
+  ]
+}

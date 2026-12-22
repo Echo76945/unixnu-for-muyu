@@ -1,0 +1,87 @@
+{
+  "source": {
+    "path": "02-img\\gm171-v3-userdata-8g\\gm171-v3-userdata-8g-normal.img",
+    "bytes": 130981888,
+    "sha256": "b0a3abefc5a13e9ffd0ef187118d3ec571b4debac7aecbe2d55adc7f0c42ae0d"
+  },
+  "output": {
+    "path": "04-build\\userdata-boot-diag-8g-log-20261222\\gm171-v3-userdata-8g-normal-no-storage-write.img",
+    "bytes": 130981888,
+    "sha256": "e6cf0ed4a022fc9f9b90fd47c53b384744a633f8ecccb47ba7d86f3960e88836",
+    "boot_bytes": 130981888,
+    "boot_sha256": "e6cf0ed4a022fc9f9b90fd47c53b384744a633f8ecccb47ba7d86f3960e88836",
+    "uefi_kernel_sha256": "7dea4f4fb4a3cc8517a82b3c323febb38c6c98b3630f7ac0daaed5c0b1ce5e92"
+  },
+  "changes": {
+    "EFI/UniXNU/unixnu.toml": {
+      "bytes": 2432,
+      "old_sha256": "759ceb4b9ed541867f3449ebdbdf9f589154d787014dc6c811e8c9ffa78b746c",
+      "new_sha256": "49e99f1c7837510c8056d49405e729cf3e308ef08461907ac589704c7ffe174f"
+    }
+  },
+  "menu": {
+    "default": "xnu-console",
+    "entries": {
+      "xnu": {
+        "sheng_log": [
+          "sheng-log=0"
+        ],
+        "sheng_data_persist": [
+          "sheng-data-persist=0"
+        ]
+      },
+      "xnu-console": {
+        "sheng_log": [
+          "sheng-log=0"
+        ],
+        "sheng_data_persist": [
+          "sheng-data-persist=0"
+        ]
+      }
+    }
+  },
+  "unchanged_files": {
+    "EFI/UniXNU/Payloads/kernel.macho": {
+      "bytes": 96256000,
+      "sha256": "e0276631babf2eaa71e844358596f6aeb9f048b62fbad0201759e8bd8282dbd1"
+    },
+    "EFI/UniXNU/Payloads/kernel.macho.crypto-hmac.json": {
+      "bytes": 344,
+      "sha256": "802192c35972e864c2bc0cda5c804d248051a46a1af4c985b904b18c1781dad3"
+    },
+    "EFI/UniXNU/Payloads/kernel.macho.adt": {
+      "bytes": 14372,
+      "sha256": "c3d7ad6c664cd737d418e987652b7ec93a972a1e8a9c864620583c6844a1fe7e"
+    },
+    "EFI/UniXNU/Payloads/kernel.macho.trustcache": {
+      "bytes": 88612,
+      "sha256": "f1b2aa114438bb64017a08180adbc04c34921cf065db073ff177234010e1a7e3"
+    },
+    "EFI/UniXNU/Payloads/kernel.macho.vroot": {
+      "bytes": 1152,
+      "sha256": "e0787c6c86441714f090642594c97dee5b8bfb472278823bcde1cfa9a8a3b46b"
+    },
+    "EFI/UniXNU/Payloads/scratch-data.img": {
+      "bytes": 1265792,
+      "sha256": "0e3705bc08c4bb2e7816c4686ac405cacfbacbf264f677b769cf75a7fc0c464e"
+    },
+    "EFI/UniXNU/Payloads/kernel.macho.gpuaddon": {
+      "bytes": 25068160,
+      "sha256": "9b16c0fbb8a172d3c59df54ce64fddc2c4120e8ade9f9e6008b5fcce0f1332b9"
+    }
+  },
+  "validation": {
+    "android_boot_v0_id": true,
+    "fat_inventory": true,
+    "uefi_field_unchanged": true,
+    "kernel_unchanged": true,
+    "adt_unchanged": true,
+    "data_seed_unchanged": true,
+    "partition_written": false
+  },
+  "safety": {
+    "temporary_boot_only": true,
+    "requires_fastboot_boot": true,
+    "partition_flash_allowed": false
+  }
+}

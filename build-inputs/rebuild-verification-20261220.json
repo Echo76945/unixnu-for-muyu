@@ -1,0 +1,78 @@
+{
+  "physical_dram_profile_bytes": 8589934592,
+  "live_memory_map_verified": false,
+  "boot_argument_bytes": 694,
+  "owned_memory_request_bytes": 5100273664,
+  "adt_generation_and_readback": "pass",
+  "firmware": {
+    "source_image_sha256": "db456a23fae86cceae798b13a9fa7242eb8315fb763fe76cc78262e4778d3ab6",
+    "kernel_sha256": "e0276631babf2eaa71e844358596f6aeb9f048b62fbad0201759e8bd8282dbd1",
+    "files": {
+      "muyu-gpu/gen71100_gmu.bin": {
+        "bytes": 80680,
+        "sha256": "435c7bac9a328b8a100df930b84b65b4d579e42be44785d0e60e3729291bb864"
+      },
+      "muyu-gpu/gen71100_sqe.fw": {
+        "bytes": 66036,
+        "sha256": "b6df660d109504dbea5a266910b037a33d893a11c6de52f524a5fd112008c401"
+      },
+      "muyu-gpu/gen71100_zap.mbn": {
+        "bytes": 12088,
+        "sha256": "463ba9b7d2e3f03ac0e6fa6358bf9c886c689b43af14face6a734bf289439fb4"
+      },
+      "novatek/novatek_nt36532_o81_fw_tm.bin": {
+        "bytes": 245760,
+        "sha256": "24aea6aef2970b641ec716522cebdc81500594cb53574b6c3587b2f061913084"
+      }
+    }
+  },
+  "checks": [
+    {
+      "command": [
+        "scripts/test-muyu-gop-touch-trace.py",
+        "--source",
+        "reference/GopFramebuffer/NativeLegacyDisplay.cpp"
+      ],
+      "returncode": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.034s\n\nOK\n"
+    },
+    {
+      "command": [
+        "scripts/test-muyu-touch27-kernel-verifier.py"
+      ],
+      "returncode": 0,
+      "output": ".......\n----------------------------------------------------------------------\nRan 7 tests in 0.006s\n\nOK\n"
+    },
+    {
+      "command": [
+        "scripts/test-muyu-ui-trace.py"
+      ],
+      "returncode": 1,
+      "output": "Traceback (most recent call last):\n  File \"D:\\muyu-handoff-20261213\\03-src\\UniXNU-muyu\\scripts\\test-muyu-ui-trace.py\", line 119, in <module>\n    main()\n  File \"D:\\muyu-handoff-20261213\\03-src\\UniXNU-muyu\\scripts\\test-muyu-ui-trace.py\", line 113, in main\n    subprocess.run([*compiler, '-std=c11', '-Wall', '-Wextra', '-Werror', '-Wno-unused-function',\n  File \"C:\\Users\\33540\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\subprocess.py\", line 548, in run\n    with Popen(*popenargs, **kwargs) as process:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\33540\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\subprocess.py\", line 1026, in __init__\n    self._execute_child(args, executable, preexec_fn, close_fds,\n  File \"C:\\Users\\33540\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\subprocess.py\", line 1538, in _execute_child\n    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [WinError 2] \u7cfb\u7edf\u627e\u4e0d\u5230\u6307\u5b9a\u7684\u6587\u4ef6\u3002\n"
+    },
+    {
+      "command": [
+        "scripts/test-verify-m5-boot-fdt.py"
+      ],
+      "returncode": 0,
+      "output": "......\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "command": [
+        "scripts/test-verify-firmware-fd.py"
+      ],
+      "returncode": 0,
+      "output": "...............\n----------------------------------------------------------------------\nRan 15 tests in 0.030s\n\nOK\n"
+    },
+    {
+      "command": [
+        "scripts/check-muyu-gpu-inputs.py"
+      ],
+      "returncode": 1,
+      "output": "ok   identity is Adreno735 / 0x43030b00 (got Adreno735 / 0x43030b00)\nok   compatible is the gen7-11-0 string\nok   chip id equals uke's A732 profile, so their profile is the right starting point\nok   gpu window (63963136, 262144) matches uke ((63963136, 262144))\nok   gmu window (64389120, 225280) matches uke ((64389120, 225280))\nok   gmu_pdc window (187170816, 65536) matches uke ((187170816, 65536))\nok   GPUCC 0x3d90000 / GCC 0x100000 match uke\nok   the three SMMU stream ids are (0, 2, 5), the same 0/2/5 uke uses (a decoded mask would have made them all 0)\nok   11 OPP levels (got 11)\nok   top OPP is 1.1 GHz (uke tops at 950 MHz, so the tables are not interchangeable)\nok   initial_pwrlevel points at the slowest level (10)\nok   first three OPPs are 1100/1000/950 MHz\nok   UBWC mode 4 (same as uke)\nok   facts this DTB does not carry stay null (no guessed values)\nok   the pinned chip profile was merged into the record\nok   the profile is the A732 entry for chip 0x43030b00\nok   profile gmu_gpu_delta equals the DTB window distance (gmu_base - gpu_base)\nok   profile ubwc_version equals the DTB ubwc mode\nok   profile firmware names match the gen71100 files this board ships\nok   profile carries 1.5 MiB GMEM, gmu chip id 0x70b0000 and a 2196 KiB preemption record\nok   profile carries UBWC swizzle 6 / highest bank bit 16\nok   profile enables ACD and preemption, keeps IFPC off (OEM gen7_11_0 behaviour)\nok   the profile records its repository, commit and file digest\nskip D:\\muyu-handoff-20261213\\03-src\\fw\\gpu-firmware is not present\nFAIL D:\\muyu-handoff-20261213\\03-src\\UniXNU-muyu\\board.toml: [gpu] block differs from the derived inputs; run --write\nskip D:\\muyu-handoff-20261213\\03-src\\fw\\dtb_04.dtb is not present\n\nfield          muyu / A735      uke / A732      \ntop OPP        1100 MHz         950 MHz         \nOPP levels     11               9               \ninitial_pwrlevel 10               8               \nchip id        0x43030b00       0x43030b00      \ngpu window     0x3d00000+0x40000 0x3d00000+0x40000\ngmu window     0x3d68000+0x37000 0x3d68000+0x37000\ngpucc / gcc    0x3d90000 / 0x100000 0x3d90000 / 0x100000\nsqe/gmu firmware identical        identical       \nzap firmware   board-specific   board-specific  \n"
+    }
+  ],
+  "kernel_rebuilt": false,
+  "fresh_seed_generated": false,
+  "new_boot_image_packaged": false
+}

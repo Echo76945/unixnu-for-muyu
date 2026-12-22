@@ -1,0 +1,17 @@
+{
+  "volume_uuid": "58B481F8-4243-4430-BF60-DDD1638D4C6E",
+  "bytes": 33554432,
+  "sha256": "f1a179bc485b179b3f79686df1570a5c2b075005e41c1a9491dc50d76517f3c8",
+  "source_regular_files": 50,
+  "source_regular_bytes": 668198,
+  "guest_mutable": true,
+  "initial_seed_signature_verified": false,
+  "seed": "Original private/var excluding staged_system_apps; symlinks preserved; runtime directories added",
+  "owner_keybag_created": false,
+  "os_inputs_modified": false,
+  "production_storage_qualified": false,
+  "source_volume_uuid": "486826F8-4D31-41E1-9203-03F3F6CF2D3B",
+  "volume_uuid_source": "fixed from CONFIG_XNU_OWNER_DATA_VOLUME_UUID",
+  "raw_sha256_after_uuid": "149042c66683b9622a818d90eb56014437732498034e1e262b0d46da3b58afb0",
+  "volume_uuid_verified_by_diskutil": true
+}

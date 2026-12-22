@@ -1,5 +1,14 @@
 # Windows 上机操作（只 `fastboot boot`，不写分区）
 
+> **2026-12-22 更新：当前冻结基线是 Release
+> [`snapshot-2026-12-22`](https://github.com/Echo76945/unixnu-for-muyu/releases/tag/snapshot-2026-12-22)
+> 中的 `cycle-gm171-coherent-noautoreset.img`，SHA-256
+> `748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f`。
+> 下面关于 M6-F 触摸追踪和旧镜像的内容是 12 月 13 日历史流程，不再代表当前基线。
+> 当前启动只使用 `fastboot boot`，不修改或重建 Data，不使用 `data-reset=1` 或
+> `sheng-autoreset`。精确命令和冻结规则见 `README.md` 与
+> `docs/HANDOFF-2026-12-22.md`。**
+
 适用：Windows 10/11 + USB 3 口 + 已解锁的 muyu。工具在 `tools/platform-tools/`。
 本文件是本仓库唯一推荐的上机流程；不要凭记忆手敲 `fastboot flash`。
 

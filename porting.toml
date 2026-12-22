@@ -1,9 +1,3 @@
-# Device record published by Echo76945/unixnu-for-muyu for the muyu (Xiaomi Pad 7 Pro) iPadOS 27 line.
-# The implementation, build tree and full evidence live in the source repositories:
-#   https://github.com/Echo76945/UniXNU-muyu        (format 2 board, pinned 9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a)
-#   https://github.com/yehua123-oos/UniXNU-muyu-format2
-# This copy is kept in step with the source record; evidence references are pinned to the source revision.
-
 schema_version = 1
 # First written 2026-11-08 from the uke repository's porting.toml, with the area ids kept identical
 # so the two records read side by side. Status vocabulary is the schema's own: device-verified /
@@ -23,7 +17,7 @@ schema_version = 1
 name = "muyu"
 soc = "SM8635"
 os_profile = "ipados-27.0.1-24A446"
-summary = "Community publication of the Xiaomi Pad 7 Pro (muyu) port to iPadOS 27.0.1 (24A446), mirrored from Echo76945/UniXNU-muyu at 9c7c3a6 (format 2 board; the iPadOS 17.7.11 line is archived at tag line-ipados-17). This repository carries the verified boot artifacts and the build and signing inputs, not the kernel tree: the payload reaches APFS SystemCryptex mount and owner-cache enumeration (panel photo 2026-11-08 14:36) and stalls before userland; the panel is the only log channel. Every evidence entry below links into the source record at the pinned revision."
+summary = "Muyu, iPadOS 27.0.1 (24A446) line as the repository's official format 2 board: payload reaches APFS SystemCryptex mount and owner-cache enumeration (panel photo 2026-11-08 14:36); the panel is the only log channel — USB CDC ACM (blocked at DEPCFG, 16 probes accepted / 0 executed) and the Linux pstore/init_boot-reader were abandoned 2026-11-08 and their code removed the same day (docs/ABANDONED-CHANNELS.md); device restored to stock 2026-11-08 16:18 with no recorded reason. 17-line desktop (CPU-composed ~1.4 fps) predates this ledger. GMU cold start + full HFI device-verified 2026-10-30; GX rail blocked; GPU paused since 2026-11-02. The 17.7.11 (21H461) line boots to a CPU-composed desktop (~1.4 fps) and is archived at tag line-ipados-17 (docs/IPADOS17-ARCHIVE.md). See docs/HANDOFF-2026-11-08.md and STATUS.md."
 
 [[area]]
 id = "configuration"
@@ -47,9 +41,9 @@ completion = ["defconfig/kernel/payload build completes and the prelinked MH_FIL
 limits = ["No manifest/hash verification of the packed image (uke's release/verify step is not used). The unqualified-final-build policy is undocumented."]
 next_action = ["Record why the 16:13 unqualified build was flashed; decide a policy for loadable=false candidates; keep board.toml the single board file (the 17 line is a tag, not a second board)."]
 evidence = [
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-08.md", result = "u158 = u157 + 989 bytes: FAT timestamps + chosen random-seed + boot-args region removing muyu_usb/muyu_usb_panic; recorded images fw/vendor_boot_27-u157.img 27507b1e... / u158 0bf6ba5f... [§3]", command = "python3 diff-clusters vendor_boot_27-u157.img vendor_boot_27-u158.img", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-08.md", result = "kernelcache_sha256 38e6d9fa... equals the uke-recorded 24A446 member; candidate 95,764,480 B sha256 7b083c24..., loadable=false; recorded 2026-11-08 16:13 build [artefact: kernel/kernel.json]", command = "cat out/muyu/ipados-27.0.1-24A446/muyu-userland/kernel/kernel.json", revision = "0000000000000000000000000000000000000000" },
-  { kind = "source", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/board.toml", result = "format 2 board promoted in place: schema_version = 2, soc_source = sm7675, os_profile = ipados-27.0.1-24A446, four-layer patch_series" },
+  { kind = "host", reference = "docs/HANDOFF-2026-11-08.md", result = "u158 = u157 + 989 bytes: FAT timestamps + chosen random-seed + boot-args region removing muyu_usb/muyu_usb_panic; recorded images fw/vendor_boot_27-u157.img 27507b1e... / u158 0bf6ba5f... [§3]", command = "python3 diff-clusters vendor_boot_27-u157.img vendor_boot_27-u158.img", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "host", reference = "docs/HANDOFF-2026-11-08.md", result = "kernelcache_sha256 38e6d9fa... equals the uke-recorded 24A446 member; candidate 95,764,480 B sha256 7b083c24..., loadable=false; recorded 2026-11-08 16:13 build [artefact: kernel/kernel.json]", command = "cat out/muyu/ipados-27.0.1-24A446/muyu-userland/kernel/kernel.json", revision = "0000000000000000000000000000000000000000" },
+  { kind = "source", reference = "board.toml", result = "format 2 board promoted in place: schema_version = 2, soc_source = sm7675, os_profile = ipados-27.0.1-24A446, four-layer patch_series" },
 ]
 
 [[area]]
@@ -67,7 +61,7 @@ completion = ["UEFI menu boots the payload entry from vendor_boot on this device
 limits = ["UEFI firmware itself is not rebuilt by the current flow; no verify step; 'firmware' here means the boot path, not a re-qualified FD build."]
 next_action = ["Regenerate boot.img from Mu-Silicium sources once, record its sha, and add it to the ledger as a build step rather than a reused artifact."]
 evidence = [
-  { kind = "device", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-08.md", result = "hundreds of preflight+flash vendor_boot+boot rows with rc=0 through 2026-11-08; recorded u159 2026-11-08T08:14:20Z [artefact: logs/flash-ledger.tsv]", command = "grep -c preflight logs/flash-ledger.tsv", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "device", reference = "docs/HANDOFF-2026-11-08.md", result = "hundreds of preflight+flash vendor_boot+boot rows with rc=0 through 2026-11-08; recorded u159 2026-11-08T08:14:20Z [artefact: logs/flash-ledger.tsv]", command = "grep -c preflight logs/flash-ledger.tsv", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]
 
 [[area]]
@@ -83,7 +77,7 @@ completion = ["Single-CPU boots are stable enough to reach APFS/owner-cache stag
 limits = ["No multi-core run on the 27 line; no SMP stability data on this SoC for 24A446."]
 next_action = ["Run the one isolation experiment (smp=1, spi-ipi=0) once the observability channel is trustworthy."]
 evidence = [
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-08.md", result = "args contain sheng-smp=0 armcpu-spi-ipi=0; recorded u159 [artefact: fw/vendor_boot_27-u159.img]", command = "extract boot-config TOML from the payload", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "host", reference = "docs/HANDOFF-2026-11-08.md", result = "args contain sheng-smp=0 armcpu-spi-ipi=0; recorded u159 [artefact: fw/vendor_boot_27-u159.img]", command = "extract boot-config TOML from the payload", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]
 
 [[area]]
@@ -120,8 +114,8 @@ completion = ["OS/SystemOS windows authenticate, APFS mounts the SystemCryptex, 
 limits = ["Cryptex contents not yet composed into the owner cache (0/0); Data-only-read-only tension with cryptex staging unresolved."]
 next_action = ["Compose the owner cache from the enumerated cryptex files; keep the Data layout decision (reset policy) explicit per boot."]
 evidence = [
-  { kind = "device", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-08.md", result = "panel shows NativeUfs OS volume ready + apfs mount of SystemCryptex + owner-cache enumeration; recorded u155, flashed 2026-11-08T06:35:19Z [artefact: logs/2026-11-08-14-36-26-878.jpg]", command = "photo transcription in docs/HANDOFF-2026-11-08.md §5", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
-  { kind = "device", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-07.md", result = "u110: store Resumed across boot, 91->147 pages, boot reached dirs_cleaner; recorded u110 2026-11-07 [§25]", command = "flash fw/vendor_boot_27-u110-family image", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "device", reference = "docs/HANDOFF-2026-11-08.md", result = "panel shows NativeUfs OS volume ready + apfs mount of SystemCryptex + owner-cache enumeration; recorded u155, flashed 2026-11-08T06:35:19Z [artefact: logs/2026-11-08-14-36-26-878.jpg]", command = "photo transcription in docs/HANDOFF-2026-11-08.md §5", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "device", reference = "docs/HANDOFF-2026-11-07.md", result = "u110: store Resumed across boot, 91->147 pages, boot reached dirs_cleaner; recorded u110 2026-11-07 [§25]", command = "flash fw/vendor_boot_27-u110-family image", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]
 
 [[area]]
@@ -139,7 +133,7 @@ completion = ["Boot state is observable end-to-end via panel photographs at 60 H
 limits = ["CPU composition only; no DPU direct scanout, no GPU compositor on the 27 line; panel drops exec-path prints."]
 next_action = ["Keep the readout format; paint the previous panic as the first boot screen (docs/SCREEN-ONLY.md §4, BravearkLastLog replay) so panics before video are not lost. The pstore line-dump was the other candidate and is abandoned."]
 evidence = [
-  { kind = "device", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-08.md", result = "full-screen 56-row readout with round tag u155; recorded u155 [artefact: logs/2026-11-08-14-36-26-878.jpg]", command = "photograph after flash", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "device", reference = "docs/HANDOFF-2026-11-08.md", result = "full-screen 56-row readout with round tag u155; recorded u155 [artefact: logs/2026-11-08-14-36-26-878.jpg]", command = "photograph after flash", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]
 
 [[area]]
@@ -156,7 +150,7 @@ completion = ["Touch and buttons produce events into IOHIDFamily on the 17-line 
 limits = ["No touch interaction has been demonstrated on the 27 line (userland never reached a UI there)."]
 next_action = ["Re-verify touch on the 27 line once userland reaches backboardd."]
 evidence = [
-  { kind = "device", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/STATUS.md", result = "Novatek touch (muyu-touch-drv=1) works as native IOService; physical buttons work; recorded 21H461 line", command = "on-device use, October sessions", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "device", reference = "STATUS.md", result = "Novatek touch (muyu-touch-drv=1) works as native IOService; physical buttons work; recorded 21H461 line", command = "on-device use, October sessions", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]
 
 [[area]]
@@ -178,8 +172,8 @@ completion = ["GMU firmware runs and answers HFI on hardware; nothing past GX po
 limits = ["No CP, no command submission, no Metal on muyu; ACD and IFPC off; ShengGmu poll caps at 10 ms; GPLL0 GPU vote does not stick."]
 next_action = ["GPU stays paused; if resumed, first collect the probe-17 on-device readout that is still owed."]
 evidence = [
-  { kind = "device", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/GPU-PROBE-RUNBOOK.md", result = "cold=0 ph=7 proto=0 fw=0x00000100 hfi=0x00000001, repeated every run; recorded 2026-10-30 [§11]", command = "probe modes 7-11 with the GPU probe images", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/GPU-PROBE-RUNBOOK.md", result = "CFG_GDSCR bit16 never sets; parent is RPMh ARC voter; RSC sender host-tested; recorded probe 17 [§12 + STATUS.md]", command = "python3 scripts/check-muyu-rpmh-host.py", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "device", reference = "docs/GPU-PROBE-RUNBOOK.md", result = "cold=0 ph=7 proto=0 fw=0x00000100 hfi=0x00000001, repeated every run; recorded 2026-10-30 [§11]", command = "probe modes 7-11 with the GPU probe images", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "host", reference = "docs/GPU-PROBE-RUNBOOK.md", result = "CFG_GDSCR bit16 never sets; parent is RPMh ARC voter; RSC sender host-tested; recorded probe 17 [§12 + STATUS.md]", command = "python3 scripts/check-muyu-rpmh-host.py", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]
 
 [[area]]
@@ -226,7 +220,7 @@ completion = ["Host-verified: RSC transfer encoding and TSENS register map; noth
 limits = ["No thermal policy, no throttle, no emergency action; the tablet can overheat during bring-up — keep sessions short and the charger monitored."]
 next_action = ["Run the read-only TSENS survey once (thermal1 image); it is one flash and zero risk relative to the USB work."]
 evidence = [
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/STATUS.md", result = "RSC sender host-tested; TSENS survey written and built, not run; wdt=-1 in every u15x image; recorded u159 args [+ docs/THERMAL-PORT.md]", command = "python3 scripts/check-muyu-rpmh-host.py; extract args from u159", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "host", reference = "STATUS.md", result = "RSC sender host-tested; TSENS survey written and built, not run; wdt=-1 in every u15x image; recorded u159 args [+ docs/THERMAL-PORT.md]", command = "python3 scripts/check-muyu-rpmh-host.py; extract args from u159", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]
 
 [[area]]
@@ -244,8 +238,8 @@ completion = ["Round-trip build->flash->ledger works and is auditable after the 
 limits = ["No hash verification of packed output; two pipelines (boot=UEFI fd, vendor_boot=payload) with the firmware one stale since 11-05."]
 next_action = ["Add a post-pack sha256 manifest (uke's release verify equivalent) and wire boot.img regeneration into the same flow."]
 evidence = [
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-08.md", result = "restore rows at 2026-11-08T08:18:44-49Z with stock shas bf68c1be.../69f1e38c.../c40dcb96...; recorded ledger head 2651 rows [artefact: logs/flash-ledger.tsv]", command = "grep restore logs/flash-ledger.tsv", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/ABANDONED-CHANNELS.md", result = "14:59 ABL-recovery fallback measured for the self-made header; stock init_boot header adopted in v4 (reader since removed); recorded v4 2026-11-08 15:26; removed 2026-11-08 21:xx [§3]", command = "python3 build-initboot-reader.py --template fw/stock/init_boot.img ...", revision = "3ad15a9c23fbf73224f2ce1a827b22fa6c774028" },
+  { kind = "host", reference = "docs/HANDOFF-2026-11-08.md", result = "restore rows at 2026-11-08T08:18:44-49Z with stock shas bf68c1be.../69f1e38c.../c40dcb96...; recorded ledger head 2651 rows [artefact: logs/flash-ledger.tsv]", command = "grep restore logs/flash-ledger.tsv", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "host", reference = "docs/ABANDONED-CHANNELS.md", result = "14:59 ABL-recovery fallback measured for the self-made header; stock init_boot header adopted in v4 (reader since removed); recorded v4 2026-11-08 15:26; removed 2026-11-08 21:xx [§3]", command = "python3 build-initboot-reader.py --template fw/stock/init_boot.img ...", revision = "3ad15a9c23fbf73224f2ce1a827b22fa6c774028" },
 ]
 
 [[area]]
@@ -270,7 +264,7 @@ completion = ["Framebuffer log pages give full boot context from a single photog
 limits = ["No real-time channel; information is capped by panel area (~230x40 chars per page) and requires a person to photograph; nothing is machine-readable; event ordering relies on tick numbers printed on the page; a dark panel loses everything, so the pram panic page is the lifeline."]
 next_action = ["Per docs/SCREEN-ONLY.md §4, port back instead of designing new: set CONFIG_XNU_BOOT_PROGRESS=y + CONFIG_XNU_NATIVE_LEGACY_DISPLAY=y on the 27 defconfig, relink BootProgress/BootUiTraceProbe/BravearkLastLog/MuyuCrashLog from kits/muyu via the existing build-native-legacy-display.py and build-boot-log.py, put sheng-build-tag on the vendor_boot cmdline, then run the check-boot-*.py suite as the flash gate. (The files.arm64 USB registration was already dropped with the driver on 2026-11-08 — the wip screen patch now registers only muyu_debug.c.)"]
 evidence = [
-  { kind = "device", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/HANDOFF-2026-11-07.md", result = "DEPCFG 16 probes accepted 0 executed (panel table); DCTL.CSFTRST never self-clears; framebuffer readout works; recorded u150-u155 [§60 + logs/2026-11-08-14-36-26-878.jpg]", command = "flash u155, photograph panel", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
-  { kind = "host", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/docs/SCREEN-ONLY.md", result = "screen API surface enumerated (block/glyph/bigchar/status/logdump/textdump/pram_bigpage/bar/protected/bounded lock) at video_console.c:1314-1769; recorded ac9718f + working tree 2026-11-08 15:59 [§2]", command = "grep -nE '^muyu_vc_[a-z_]+\\(' osfmk/console/video_console.c", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
-  { kind = "source", reference = "https://github.com/Echo76945/UniXNU-muyu/blob/9c7c3a6d33acef114e0d6347d2d06d714d7f3b6a/drivers/MuyuDebug/muyu_debug.c", result = "the entire screen capability (which lived only in tree/.cache/xnu-work, 126 uncommitted changes) is now archived in the device repo: 4 source files + 2453-line patch over 7 files; recorded 2026-11-08 17:31 [+ patches/xnu/wip/muyu-screen-wip-20261108.patch]", command = "git diff HEAD -- osfmk/console/video_console.c pexpert/arm/pe_init.c bsd/conf/files.arm64 bsd/dev/arm/muyu_*.c", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "device", reference = "docs/HANDOFF-2026-11-07.md", result = "DEPCFG 16 probes accepted 0 executed (panel table); DCTL.CSFTRST never self-clears; framebuffer readout works; recorded u150-u155 [§60 + logs/2026-11-08-14-36-26-878.jpg]", command = "flash u155, photograph panel", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "host", reference = "docs/SCREEN-ONLY.md", result = "screen API surface enumerated (block/glyph/bigchar/status/logdump/textdump/pram_bigpage/bar/protected/bounded lock) at video_console.c:1314-1769; recorded ac9718f + working tree 2026-11-08 15:59 [§2]", command = "grep -nE '^muyu_vc_[a-z_]+\\(' osfmk/console/video_console.c", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
+  { kind = "source", reference = "drivers/MuyuDebug/muyu_debug.c", result = "the entire screen capability (which lived only in tree/.cache/xnu-work, 126 uncommitted changes) is now archived in the device repo: 4 source files + 2453-line patch over 7 files; recorded 2026-11-08 17:31 [+ patches/xnu/wip/muyu-screen-wip-20261108.patch]", command = "git diff HEAD -- osfmk/console/video_console.c pexpert/arm/pe_init.c bsd/conf/files.arm64 bsd/dev/arm/muyu_*.c", revision = "714179fd56cf909e3725e9c6681eb76fa253075b" },
 ]

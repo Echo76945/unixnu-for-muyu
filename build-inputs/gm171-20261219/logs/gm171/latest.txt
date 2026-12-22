@@ -1,0 +1,5 @@
+#slot 149 t=301s muyu
+GPU3 H276 R1 I0 F0 r142/142 f576 g1 s400 G0 q4644 u0
+GPU4 S FitnesP1 x50817 c50812 f0 l3/0 g30 u3
+GPU5 M a3.2/1.2 k0 s5/0 r1 o7/0/1 n7 d00:0/322
+GPU6 K0

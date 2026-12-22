@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-21T15:20:18.413334+00:00",
+  "status": "generated_candidate_not_original_device_data",
+  "warning": "This is first-install state derived from the 24A446 OS image. It is not the preserved Muyu Data container and contains no recovered user data.",
+  "device": "Xiaomi Pad 7 Pro (muyu)",
+  "os_profile": "ipados-27.0.1-24A446",
+  "source_ipsw_url": "https://updates.cdn-apple.com/2026FallFCS/6074e110-d48d-40c2-b0e8-b611520941a3/iPad17,1,iPad17,2,iPad17,3,iPad17,4_27.0.1_24A446_Restore.ipsw",
+  "declared_ipsw_sha256_not_rehashed_by_workflow": "fa93b653cc03c80ee5009302545479cb3b0f7bbaaa43f43a25e70cc328575b7a",
+  "os_image_member": "043-68950-668.dmg.aea",
+  "os_image_sha256": "8a12cdad43f8f0d33dadcf01a800a560222baf40c05f71374c460ba57ba3a739",
+  "source_aea_sha256": "ada8410520eefa0b4dfda5f8881a7a3a6c908f7705c734837b6a9c1ef267ebdd",
+  "os_image_size": 9613344768,
+  "launchd_sha256": "c640246d38aaeb2d2372aff1e5aa0de59dec267f53c0dfc155f7837e717af68b",
+  "volume_uuid": "58B481F8-4243-4430-BF60-DDD1638D4C6E",
+  "grow_gib": 8,
+  "skip_setup": false,
+  "passcode_policy": "fresh first-install state; choose no passcode during setup",
+  "passcode_state_verified_on_device": false,
+  "packed_output": "muyu-data-8g.generated.dbr",
+  "packed_sha256": "0e3705bc08c4bb2e7816c4686ac405cacfbacbf264f677b769cf75a7fc0c464e",
+  "packed_bytes": 1265792,
+  "logical_bytes": 8589934592,
+  "logical_gib": 8.0,
+  "extents": 6,
+  "volume_superblocks": 6,
+  "container": {
+    "block_size": 4096,
+    "container_uuid": "4A0CFFCA-BFE7-4BDB-933C-8A9DBDAB3C9A"
+  },
+  "production_storage_qualified": false,
+  "device_boot_verified": false
+}

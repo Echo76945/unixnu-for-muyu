@@ -1,0 +1,13 @@
+{
+  "logical_bytes": 8589934592,
+  "logical_gib": 8.0,
+  "packed_bytes": 1265792,
+  "packed_sha256": "0e3705bc08c4bb2e7816c4686ac405cacfbacbf264f677b769cf75a7fc0c464e",
+  "extents": 6,
+  "volume_uuid": "58B481F8-4243-4430-BF60-DDD1638D4C6E",
+  "volume_superblocks": 6,
+  "container": {
+    "block_size": 4096,
+    "container_uuid": "4A0CFFCA-BFE7-4BDB-933C-8A9DBDAB3C9A"
+  }
+}

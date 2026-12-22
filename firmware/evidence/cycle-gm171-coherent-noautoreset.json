@@ -1,0 +1,42 @@
+{
+  "boot_bytes": 130985984,
+  "boot_sha256": "748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f",
+  "uefi_kernel_sha256": "01874be85f0bc62bcea637f8ac4a071fa4c995f3b07867b13a551d397b3261fc",
+  "source_boot": "/Users/diannao/ipados27-muyu/reproduce/cycles/gpu-metal-package88-adreno06c4-preflight/uefi-composed.img",
+  "source_boot_sha256": "2515559e570ad30ee936a30940120bd2ca8785290a82bb665641b86ae4ba797d",
+  "menu_sha256": "215caed0c6f6f373566e130ce429e26c03b7fd148611ec1be1d212fe6e3fdb8b",
+  "payload_sha256": "96e82c5906909e14567e0201f88d5272867f8bd585b0e58a4d7fc813ab656e52",
+  "sheng_log": 1,
+  "msgbuf": 4194304,
+  "root_partition": "userdata",
+  "sheng_autoreset": 0,
+  "sheng_build_tag": "",
+  "extra_boot_args": [
+    "sheng-gpu-power=9",
+    "sheng-gpu-metal=2",
+    "sheng-gpu-addon=1",
+    "gpu-pool=1",
+    "sheng-gpu-owned-coherent=1",
+    "sheng-gpu-preempt=2",
+    "sheng-gpu-dcvs=1",
+    "sheng-fb-gpu=1",
+    "sheng-fb-bgra=1",
+    "smp=1",
+    "armcpu-spi-ipi=1",
+    "usb=1",
+    "uke-aks-wrap=1",
+    "sheng-backlight=1",
+    "appsync=1",
+    "muyu-buttons=1"
+  ],
+  "dropped_boot_args": [
+    "sheng-gpu-addon",
+    "muyu-display-trace",
+    "muyu-logo-ui-history",
+    "muyu-s0-diag",
+    "muyu-touch-latency",
+    "muyu-panic-console",
+    "armcpu-spi-ipi",
+    "sheng-disable-jobs"
+  ]
+}

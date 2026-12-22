@@ -2,6 +2,21 @@
 
 重编内核 / 重组镜像必需、且无法从公开渠道稳定复现的输入。哈希为 SHA-256。
 
+## 0. 2026-12-22 当前基线
+
+- 当前唯一冻结基线是 Release `snapshot-2026-12-22` 中的
+  `cycle-gm171-coherent-noautoreset.img`，SHA-256
+  `748bb0510c4b742db9cde54a05f3e455a09718e00e4728da0b8b6a01423b9a3f`。
+- 成功镜像内嵌的 `Payloads/scratch-data.img` 为 1,478,848 字节、逻辑容量 8 GiB，
+  SHA-256 `88176027403c5c4f8a5f7bca8ddc81f38550e4908d656d756b2d739855375264`。
+- `data-8g/muyu-data-8g.generated.dbr` 是 12 月 21 日生成的独立候选，SHA-256
+  `0e3705bc08c4bb2e7816c4686ac405cacfbacbf264f677b769cf75a7fc0c464e`；
+  它不是当前设备 seed，不能用来替换成功镜像内的 seed。
+- `gm171-20261219/` 保存 GPU 基线的内核报告、AIR addon、owner trust、日志、元数据和源码归档。
+  Release 只包含不武装 watchdog 的 `cycle-gm171-coherent-noautoreset.img`。
+- 不要再使用 `data-reset=1`、seed-reset 镜像或本文件后面 12 月 13 日流程中的旧 seed
+  去改写当前设备 Data。旧流程仅作为历史构建资料保留。
+
 ## 1. 文件清单
 
 | 文件 | 大小 | SHA-256 | 用途 |

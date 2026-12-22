@@ -177,6 +177,13 @@ SHA256SUMS / SHA256SUMS.txt     Git 文件全量 SHA-256 清单
 
 ---
 
+## 贡献者
+
+- [Echo76945](https://github.com/Echo76945)：仓库维护与 27 线移植推进
+- [yehua123-oos](https://github.com/yehua123-oos)：UniXNU / Muyu 基础移植、GPU 源分支与参考包贡献
+
+---
+
 ## 未包含
 
 - 设备 `userdata` 备份：不存在；格式化或重建会破坏当前已进入桌面的 iPadOS 环境。
